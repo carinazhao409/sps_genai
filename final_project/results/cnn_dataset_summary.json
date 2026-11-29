@@ -1,0 +1,138 @@
+{
+  "dataset": "Fruits-360 100x100",
+  "source_commit": "bed1c24ee70de1569272de3882fbde88211c08b5",
+  "seed": 42,
+  "classes": [
+    "apple",
+    "banana",
+    "bell pepper",
+    "carrot",
+    "cucumber",
+    "lemon",
+    "onion",
+    "orange",
+    "pear",
+    "potato",
+    "strawberry",
+    "tomato"
+  ],
+  "source_folders": {
+    "apple": [
+      "Apple Golden 1",
+      "Apple Granny Smith 1",
+      "Apple Red 1"
+    ],
+    "banana": [
+      "Banana 1",
+      "Banana 2"
+    ],
+    "orange": [
+      "Orange 1",
+      "Orange 2"
+    ],
+    "lemon": [
+      "Lemon 1",
+      "Lemon Meyer 1"
+    ],
+    "tomato": [
+      "Tomato 1",
+      "Tomato 2",
+      "Tomato Cherry Red 1"
+    ],
+    "potato": [
+      "Potato Red 1",
+      "Potato White 1"
+    ],
+    "onion": [
+      "Onion Red 1",
+      "Onion White 1"
+    ],
+    "carrot": [
+      "Carrot 1"
+    ],
+    "cucumber": [
+      "Cucumber 1",
+      "Cucumber 3"
+    ],
+    "bell pepper": [
+      "Pepper Green 1",
+      "Pepper Red 1",
+      "Pepper Yellow 1"
+    ],
+    "pear": [
+      "Pear 1",
+      "Pear 2"
+    ],
+    "strawberry": [
+      "Strawberry 1",
+      "Strawberry 2"
+    ]
+  },
+  "class_counts": {
+    "apple": {
+      "train": 396,
+      "validation": 102,
+      "test": 150
+    },
+    "banana": {
+      "train": 379,
+      "validation": 95,
+      "test": 149
+    },
+    "bell pepper": {
+      "train": 396,
+      "validation": 102,
+      "test": 150
+    },
+    "carrot": {
+      "train": 120,
+      "validation": 31,
+      "test": 50
+    },
+    "cucumber": {
+      "train": 320,
+      "validation": 80,
+      "test": 125
+    },
+    "lemon": {
+      "train": 400,
+      "validation": 100,
+      "test": 150
+    },
+    "onion": {
+      "train": 400,
+      "validation": 100,
+      "test": 150
+    },
+    "orange": {
+      "train": 400,
+      "validation": 100,
+      "test": 150
+    },
+    "pear": {
+      "train": 400,
+      "validation": 100,
+      "test": 150
+    },
+    "potato": {
+      "train": 400,
+      "validation": 100,
+      "test": 150
+    },
+    "strawberry": {
+      "train": 400,
+      "validation": 100,
+      "test": 150
+    },
+    "tomato": {
+      "train": 396,
+      "validation": 102,
+      "test": 150
+    }
+  },
+  "totals": {
+    "train": 4407,
+    "validation": 1112,
+    "test": 1674
+  }
+}
