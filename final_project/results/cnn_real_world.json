@@ -1,0 +1,116 @@
+{
+  "images": 12,
+  "top1_accuracy": 0.0,
+  "top3_accuracy": 0.25,
+  "low_confidence_count": 1,
+  "predictions": [
+    {
+      "file": "apple_01.jpg",
+      "actual": "apple",
+      "predicted": "strawberry",
+      "confidence": 0.9823,
+      "correct": false,
+      "top3_correct": false,
+      "low_confidence": false
+    },
+    {
+      "file": "banana_01.jpg",
+      "actual": "banana",
+      "predicted": "lemon",
+      "confidence": 0.9344,
+      "correct": false,
+      "top3_correct": false,
+      "low_confidence": false
+    },
+    {
+      "file": "bell pepper_01.jpg",
+      "actual": "bell pepper",
+      "predicted": "apple",
+      "confidence": 0.9924,
+      "correct": false,
+      "top3_correct": false,
+      "low_confidence": false
+    },
+    {
+      "file": "carrot_01.jpg",
+      "actual": "carrot",
+      "predicted": "apple",
+      "confidence": 0.9999,
+      "correct": false,
+      "top3_correct": false,
+      "low_confidence": false
+    },
+    {
+      "file": "cucumber_01.jpg",
+      "actual": "cucumber",
+      "predicted": "pear",
+      "confidence": 0.8216,
+      "correct": false,
+      "top3_correct": true,
+      "low_confidence": false
+    },
+    {
+      "file": "lemon_01.jpg",
+      "actual": "lemon",
+      "predicted": "apple",
+      "confidence": 0.9999,
+      "correct": false,
+      "top3_correct": false,
+      "low_confidence": false
+    },
+    {
+      "file": "onion_01.jpg",
+      "actual": "onion",
+      "predicted": "pear",
+      "confidence": 0.9552,
+      "correct": false,
+      "top3_correct": true,
+      "low_confidence": false
+    },
+    {
+      "file": "orange_01.jpg",
+      "actual": "orange",
+      "predicted": "bell pepper",
+      "confidence": 0.9996,
+      "correct": false,
+      "top3_correct": false,
+      "low_confidence": false
+    },
+    {
+      "file": "pear_01.jpg",
+      "actual": "pear",
+      "predicted": "banana",
+      "confidence": 0.7821,
+      "correct": false,
+      "top3_correct": false,
+      "low_confidence": false
+    },
+    {
+      "file": "potato_01.jpg",
+      "actual": "potato",
+      "predicted": "onion",
+      "confidence": 0.5732,
+      "correct": false,
+      "top3_correct": false,
+      "low_confidence": true
+    },
+    {
+      "file": "strawberry_01.jpg",
+      "actual": "strawberry",
+      "predicted": "tomato",
+      "confidence": 0.9815,
+      "correct": false,
+      "top3_correct": true,
+      "low_confidence": false
+    },
+    {
+      "file": "tomato_01.jpg",
+      "actual": "tomato",
+      "predicted": "apple",
+      "confidence": 0.9322,
+      "correct": false,
+      "top3_correct": false,
+      "low_confidence": false
+    }
+  ]
+}

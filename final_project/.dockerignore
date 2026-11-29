@@ -1,0 +1,12 @@
+**/__pycache__
+.git
+results
+scripts
+tests
+data/*
+!data/deployment/
+data/deployment/*
+!data/deployment/train.jsonl
+models/*
+!models/recipe_vae.pth
+!models/ingredient_cnn.pth

@@ -1,0 +1,1 @@
+﻿{"prediction":"apple","confidence":0.9335,"alternatives":[{"ingredient":"apple","confidence":0.9335},{"ingredient":"pear","confidence":0.0654},{"ingredient":"onion","confidence":0.0008}],"low_confidence":false,"requires_confirmation":true}
