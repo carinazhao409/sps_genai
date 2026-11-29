@@ -1,0 +1,2008 @@
+[
+  {
+    "inventory": [
+      "egg",
+      "tomato",
+      "onion",
+      "salt",
+      "olive oil"
+    ],
+    "predictions": [
+      {
+        "ingredient": "garlic",
+        "model_score": 0.8476
+      },
+      {
+        "ingredient": "pepper",
+        "model_score": 0.802
+      },
+      {
+        "ingredient": "milk",
+        "model_score": 0.7019
+      },
+      {
+        "ingredient": "zucchini",
+        "model_score": 0.691
+      },
+      {
+        "ingredient": "ground beef",
+        "model_score": 0.6373
+      }
+    ],
+    "baseline": [
+      {
+        "id": 311470,
+        "name": "Old Fashioned Egg Salad Sandwich",
+        "ingredients": [
+          "egg",
+          "onion"
+        ],
+        "original_ingredients": [
+          "egg",
+          "onion"
+        ],
+        "quantities": null,
+        "steps": [
+          "boil the egg till hard,shell and crumble with a fork,in a bowl.",
+          "add salad dressing and onion.",
+          "mix well.",
+          "spread on white bread."
+        ],
+        "minutes": 7,
+        "category": "Lunch/Snacks",
+        "keywords": [
+          "< 15 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 1.0,
+        "Calories": 233.0,
+        "ProteinContent": 10.8,
+        "RecipeServings": 1.0,
+        "matched": [
+          "egg",
+          "onion"
+        ],
+        "missing": [],
+        "coverage": 1.0,
+        "utilization": 0.4,
+        "score": 0.82
+      },
+      {
+        "id": 286255,
+        "name": "Jacks Tomato Soup",
+        "ingredients": [
+          "salt",
+          "tomato"
+        ],
+        "original_ingredients": [
+          "tomatoes",
+          "salt"
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ],
+        "steps": [
+          "Boil Them."
+        ],
+        "minutes": 20,
+        "category": "Vegetable",
+        "keywords": [
+          "Low Protein",
+          "Low Cholesterol",
+          "Healthy",
+          "Kosher",
+          "< 30 Mins",
+          "Beginner Cook",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 19.3,
+        "ProteinContent": 0.9,
+        "RecipeServings": 4.0,
+        "matched": [
+          "salt",
+          "tomato"
+        ],
+        "missing": [],
+        "coverage": 1.0,
+        "utilization": 0.4,
+        "score": 0.82
+      },
+      {
+        "id": 38676,
+        "name": "A Different Kind of French Toast",
+        "ingredients": [
+          "egg",
+          "hot mustard",
+          "onion",
+          "salt",
+          "tomato"
+        ],
+        "original_ingredients": [
+          "egg",
+          "salt",
+          "tomatoes",
+          "onion",
+          "hot mustard"
+        ],
+        "quantities": null,
+        "steps": [
+          "Break the egg into a cup or small bowl and beat with a fork till the yolk and egg white is mixed.",
+          "Put the salt in the egg mixture and stir.",
+          "Cut tomato into slices.",
+          "Cut up onion finely.",
+          "Heat pan with oil in it on medium till oil starts to cook.  Make sure the oil covers the entire pan.",
+          "Pour egg mixture in pan and put the piece of bread on top immediately or it will not stick.",
+          "Let it cook till the egg is golden brown on the one side and then flip it over.",
+          "When the other side is crunchy as well, take it out.",
+          "Spread the mustard on the side of the bread with the egg on it.",
+          "Add the remaining toppings and enjoy!"
+        ],
+        "minutes": 10,
+        "category": "Breakfast",
+        "keywords": [
+          "Czech",
+          "European",
+          "< 15 Mins",
+          "Beginner Cook",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 2.0,
+        "Calories": 317.6,
+        "ProteinContent": 10.7,
+        "RecipeServings": 1.0,
+        "matched": [
+          "egg",
+          "onion",
+          "salt",
+          "tomato"
+        ],
+        "missing": [
+          "hot mustard"
+        ],
+        "coverage": 0.8,
+        "utilization": 0.8,
+        "score": 0.7499999999999999
+      },
+      {
+        "id": 139213,
+        "name": "Huevos a La Mexicana",
+        "ingredients": [
+          "butter",
+          "egg",
+          "onion",
+          "salt",
+          "tomato"
+        ],
+        "original_ingredients": [
+          "eggs",
+          "tomatoes",
+          "onion",
+          "butter",
+          "salt"
+        ],
+        "quantities": null,
+        "steps": [
+          "Melt the butter with the oil in a deep skillet, add the onion and the peppers and sauté until the onion is translucent.",
+          "Add the tomato and the eggs, stirring constantly to prevent sticking until the eggs are done.",
+          "Season to taste with salt."
+        ],
+        "minutes": 15,
+        "category": "Breakfast",
+        "keywords": [
+          "Vegetable",
+          "Mexican",
+          "Very Low Carbs",
+          "< 15 Mins",
+          "Beginner Cook",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 35.0,
+        "Calories": 271.6,
+        "ProteinContent": 13.4,
+        "RecipeServings": 2.0,
+        "matched": [
+          "egg",
+          "onion",
+          "salt",
+          "tomato"
+        ],
+        "missing": [
+          "butter"
+        ],
+        "coverage": 0.8,
+        "utilization": 0.8,
+        "score": 0.7499999999999999
+      },
+      {
+        "id": 481472,
+        "name": "Bruschetta Al Pomodro E Basilico",
+        "ingredients": [
+          "basil leaves",
+          "olive oil",
+          "onion",
+          "salt",
+          "tomato"
+        ],
+        "original_ingredients": [
+          "olive oil",
+          "salt",
+          "tomatoes",
+          "onion",
+          "basil leaves"
+        ],
+        "quantities": null,
+        "steps": [
+          "Dip the bread slices into a mixture of ¼ cup Olive Oil, few teaspoons of Italian seasoning and salt.  Do not soak – just lightly place; you can event just brush for flavor.",
+          "Dice the tomatoes and onions, and place in mixing bowl.  Add the remainder Olive Oil, using extra if necessary, and add some salt and pepper and seasoning.  The perfect proportions of salt and Italian seasoning make the perfect dish.",
+          "Place the vegetables on the bread slices.  Toast for 5 minutes.",
+          "Season the toasted bruschettas with basil and Italian seasoning.  You may choose to add cheese.  Serve with wine and pasta."
+        ],
+        "minutes": 20,
+        "category": "Greens",
+        "keywords": [
+          "Onions",
+          "Vegetable",
+          "European",
+          "Low Protein",
+          "Kid Friendly",
+          "< 30 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 271.1,
+        "ProteinContent": 2.6,
+        "RecipeServings": 5.0,
+        "matched": [
+          "olive oil",
+          "onion",
+          "salt",
+          "tomato"
+        ],
+        "missing": [
+          "basil leaves"
+        ],
+        "coverage": 0.8,
+        "utilization": 0.8,
+        "score": 0.7499999999999999
+      }
+    ],
+    "hybrid": [
+      {
+        "id": 286255,
+        "name": "Jacks Tomato Soup",
+        "ingredients": [
+          "salt",
+          "tomato"
+        ],
+        "original_ingredients": [
+          "tomatoes",
+          "salt"
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ],
+        "steps": [
+          "Boil Them."
+        ],
+        "minutes": 20,
+        "category": "Vegetable",
+        "keywords": [
+          "Low Protein",
+          "Low Cholesterol",
+          "Healthy",
+          "Kosher",
+          "< 30 Mins",
+          "Beginner Cook",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 19.3,
+        "ProteinContent": 0.9,
+        "RecipeServings": 4.0,
+        "matched": [
+          "salt",
+          "tomato"
+        ],
+        "missing": [],
+        "coverage": 1.0,
+        "utilization": 0.4,
+        "score": 0.82,
+        "latent_similarity": 0.7127408981323242,
+        "hybrid_score": 0.8290926122665405
+      },
+      {
+        "id": 311470,
+        "name": "Old Fashioned Egg Salad Sandwich",
+        "ingredients": [
+          "egg",
+          "onion"
+        ],
+        "original_ingredients": [
+          "egg",
+          "onion"
+        ],
+        "quantities": null,
+        "steps": [
+          "boil the egg till hard,shell and crumble with a fork,in a bowl.",
+          "add salad dressing and onion.",
+          "mix well.",
+          "spread on white bread."
+        ],
+        "minutes": 7,
+        "category": "Lunch/Snacks",
+        "keywords": [
+          "< 15 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 1.0,
+        "Calories": 233.0,
+        "ProteinContent": 10.8,
+        "RecipeServings": 1.0,
+        "matched": [
+          "egg",
+          "onion"
+        ],
+        "missing": [],
+        "coverage": 1.0,
+        "utilization": 0.4,
+        "score": 0.82,
+        "latent_similarity": 0.6488937139511108,
+        "hybrid_score": 0.8211117142438888
+      },
+      {
+        "id": 38676,
+        "name": "A Different Kind of French Toast",
+        "ingredients": [
+          "egg",
+          "hot mustard",
+          "onion",
+          "salt",
+          "tomato"
+        ],
+        "original_ingredients": [
+          "egg",
+          "salt",
+          "tomatoes",
+          "onion",
+          "hot mustard"
+        ],
+        "quantities": null,
+        "steps": [
+          "Break the egg into a cup or small bowl and beat with a fork till the yolk and egg white is mixed.",
+          "Put the salt in the egg mixture and stir.",
+          "Cut tomato into slices.",
+          "Cut up onion finely.",
+          "Heat pan with oil in it on medium till oil starts to cook.  Make sure the oil covers the entire pan.",
+          "Pour egg mixture in pan and put the piece of bread on top immediately or it will not stick.",
+          "Let it cook till the egg is golden brown on the one side and then flip it over.",
+          "When the other side is crunchy as well, take it out.",
+          "Spread the mustard on the side of the bread with the egg on it.",
+          "Add the remaining toppings and enjoy!"
+        ],
+        "minutes": 10,
+        "category": "Breakfast",
+        "keywords": [
+          "Czech",
+          "European",
+          "< 15 Mins",
+          "Beginner Cook",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 2.0,
+        "Calories": 317.6,
+        "ProteinContent": 10.7,
+        "RecipeServings": 1.0,
+        "matched": [
+          "egg",
+          "onion",
+          "salt",
+          "tomato"
+        ],
+        "missing": [
+          "hot mustard"
+        ],
+        "coverage": 0.8,
+        "utilization": 0.8,
+        "score": 0.7499999999999999,
+        "latent_similarity": 0.9089314937591553,
+        "hybrid_score": 0.8011164367198943
+      },
+      {
+        "id": 139213,
+        "name": "Huevos a La Mexicana",
+        "ingredients": [
+          "butter",
+          "egg",
+          "onion",
+          "salt",
+          "tomato"
+        ],
+        "original_ingredients": [
+          "eggs",
+          "tomatoes",
+          "onion",
+          "butter",
+          "salt"
+        ],
+        "quantities": null,
+        "steps": [
+          "Melt the butter with the oil in a deep skillet, add the onion and the peppers and sauté until the onion is translucent.",
+          "Add the tomato and the eggs, stirring constantly to prevent sticking until the eggs are done.",
+          "Season to taste with salt."
+        ],
+        "minutes": 15,
+        "category": "Breakfast",
+        "keywords": [
+          "Vegetable",
+          "Mexican",
+          "Very Low Carbs",
+          "< 15 Mins",
+          "Beginner Cook",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 35.0,
+        "Calories": 271.6,
+        "ProteinContent": 13.4,
+        "RecipeServings": 2.0,
+        "matched": [
+          "egg",
+          "onion",
+          "salt",
+          "tomato"
+        ],
+        "missing": [
+          "butter"
+        ],
+        "coverage": 0.8,
+        "utilization": 0.8,
+        "score": 0.7499999999999999,
+        "latent_similarity": 0.8103113174438477,
+        "hybrid_score": 0.7887889146804808
+      },
+      {
+        "id": 481472,
+        "name": "Bruschetta Al Pomodro E Basilico",
+        "ingredients": [
+          "basil leaves",
+          "olive oil",
+          "onion",
+          "salt",
+          "tomato"
+        ],
+        "original_ingredients": [
+          "olive oil",
+          "salt",
+          "tomatoes",
+          "onion",
+          "basil leaves"
+        ],
+        "quantities": null,
+        "steps": [
+          "Dip the bread slices into a mixture of ¼ cup Olive Oil, few teaspoons of Italian seasoning and salt.  Do not soak – just lightly place; you can event just brush for flavor.",
+          "Dice the tomatoes and onions, and place in mixing bowl.  Add the remainder Olive Oil, using extra if necessary, and add some salt and pepper and seasoning.  The perfect proportions of salt and Italian seasoning make the perfect dish.",
+          "Place the vegetables on the bread slices.  Toast for 5 minutes.",
+          "Season the toasted bruschettas with basil and Italian seasoning.  You may choose to add cheese.  Serve with wine and pasta."
+        ],
+        "minutes": 20,
+        "category": "Greens",
+        "keywords": [
+          "Onions",
+          "Vegetable",
+          "European",
+          "Low Protein",
+          "Kid Friendly",
+          "< 30 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 271.1,
+        "ProteinContent": 2.6,
+        "RecipeServings": 5.0,
+        "matched": [
+          "olive oil",
+          "onion",
+          "salt",
+          "tomato"
+        ],
+        "missing": [
+          "basil leaves"
+        ],
+        "coverage": 0.8,
+        "utilization": 0.8,
+        "score": 0.7499999999999999,
+        "latent_similarity": 0.793587327003479,
+        "hybrid_score": 0.7866984158754348
+      }
+    ]
+  },
+  {
+    "inventory": [
+      "chicken breast",
+      "garlic",
+      "rice",
+      "carrot"
+    ],
+    "predictions": [
+      {
+        "ingredient": "onion",
+        "model_score": 0.8577
+      },
+      {
+        "ingredient": "salt",
+        "model_score": 0.8444
+      },
+      {
+        "ingredient": "olive oil",
+        "model_score": 0.6345
+      },
+      {
+        "ingredient": "pepper",
+        "model_score": 0.6169
+      },
+      {
+        "ingredient": "green pepper",
+        "model_score": 0.6068
+      }
+    ],
+    "baseline": [
+      {
+        "id": 37561,
+        "name": "Easy marinade",
+        "ingredients": [
+          "garlic",
+          "salsa verde"
+        ],
+        "original_ingredients": [
+          "salsa verde",
+          "garlic"
+        ],
+        "quantities": [
+          "1",
+          "3"
+        ],
+        "steps": [
+          "Mix together and mariniate 2 hours.",
+          "Tip: leave on the steaks after marinating.",
+          "It carmalizes great under fire."
+        ],
+        "minutes": 5,
+        "category": "Mexican",
+        "keywords": [
+          "Low Protein",
+          "Low Cholesterol",
+          "Healthy",
+          "< 15 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 15.8,
+        "ProteinContent": 0.8,
+        "RecipeServings": 4.0,
+        "matched": [
+          "garlic"
+        ],
+        "missing": [
+          "salsa verde"
+        ],
+        "coverage": 0.5,
+        "utilization": 0.25,
+        "score": 0.375
+      },
+      {
+        "id": 422006,
+        "name": "Garlic Honey",
+        "ingredients": [
+          "garlic",
+          "honey"
+        ],
+        "original_ingredients": [
+          "honey",
+          "garlic cloves"
+        ],
+        "quantities": [
+          "250",
+          "30"
+        ],
+        "steps": [
+          "Peel the garlic cloves, put them in a jar, pour the honey and seal it.",
+          "Use at least 1 week later."
+        ],
+        "minutes": 5,
+        "category": "Low Protein",
+        "keywords": [
+          "Low Cholesterol",
+          "Healthy",
+          "< 15 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 878.9,
+        "ProteinContent": 6.5,
+        "RecipeServings": 1.0,
+        "matched": [
+          "garlic"
+        ],
+        "missing": [
+          "honey"
+        ],
+        "coverage": 0.5,
+        "utilization": 0.25,
+        "score": 0.375
+      },
+      {
+        "id": 197529,
+        "name": "Sava",
+        "ingredients": [
+          "garlic",
+          "margarine"
+        ],
+        "original_ingredients": [
+          "margarine",
+          "garlic clove"
+        ],
+        "quantities": null,
+        "steps": [
+          "Melt margarine over a gentle heat.",
+          "add soya flour and cook until slightly thickened.",
+          "remove from heat and stir in garlic and yeast extract. pour into a container and chill."
+        ],
+        "minutes": 10,
+        "category": "Vegan",
+        "keywords": [
+          "< 15 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 289.9,
+        "ProteinContent": 8.9,
+        "RecipeServings": 4.0,
+        "matched": [
+          "garlic"
+        ],
+        "missing": [
+          "margarine"
+        ],
+        "coverage": 0.5,
+        "utilization": 0.25,
+        "score": 0.375
+      },
+      {
+        "id": 178217,
+        "name": "Chili Sauce",
+        "ingredients": [
+          "garlic",
+          "sea salt"
+        ],
+        "original_ingredients": [
+          "garlic cloves",
+          "sea salt"
+        ],
+        "quantities": null,
+        "steps": [
+          "Fry chilis until roasted but not burned.",
+          "Puree: chilis, garlic, 1/3 c oil, and salt."
+        ],
+        "minutes": 15,
+        "category": "Sauces",
+        "keywords": [
+          "< 15 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 1138.6,
+        "ProteinContent": 6.3,
+        "RecipeServings": null,
+        "matched": [
+          "garlic"
+        ],
+        "missing": [
+          "sea salt"
+        ],
+        "coverage": 0.5,
+        "utilization": 0.25,
+        "score": 0.375
+      },
+      {
+        "id": 37331,
+        "name": "Sauteed Peas With Mushrooms and Garlic",
+        "ingredients": [
+          "butter",
+          "garlic"
+        ],
+        "original_ingredients": [
+          "garlic cloves",
+          "butter"
+        ],
+        "quantities": null,
+        "steps": [
+          "Melt butter in skillet.",
+          "Add mushrooms and garlic.",
+          "Saute until mushrooms are tender, about 5 minutes.",
+          "Add frozen peas and stir to coat.",
+          "Cover pan tightly and simmer for approx 15 minutes, or until peas are tender, stirring occasionally.",
+          "Salt and pepper to taste."
+        ],
+        "minutes": 20,
+        "category": "Vegetable",
+        "keywords": [
+          "< 30 Mins",
+          "Stove Top",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 17.0,
+        "Calories": 203.8,
+        "ProteinContent": 7.9,
+        "RecipeServings": null,
+        "matched": [
+          "garlic"
+        ],
+        "missing": [
+          "butter"
+        ],
+        "coverage": 0.5,
+        "utilization": 0.25,
+        "score": 0.375
+      }
+    ],
+    "hybrid": [
+      {
+        "id": 379514,
+        "name": "Tropical Teriyaki Chicken",
+        "ingredients": [
+          "chicken breasts",
+          "garlic"
+        ],
+        "original_ingredients": [
+          "garlic cloves",
+          "chicken breasts"
+        ],
+        "quantities": null,
+        "steps": [
+          "Combine marinade ingredients in large ziploc bag (gallon size).  Add chicken and let it marinate in the refrigerator all day or overnight.",
+          "Grill over low to medium heat (gas grill).  While chicken is grilling, heat marinade in saucepan, let it simmer for 10 - 15 minutes so that it reduces and eliminates any bacteria from the raw chicken.  Serve the marinade as a sauce or dip."
+        ],
+        "minutes": 20,
+        "category": "Meat",
+        "keywords": [
+          "High Protein",
+          "High In...",
+          "Summer",
+          "< 30 Mins",
+          "Beginner Cook",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 292.4,
+        "ProteinContent": 31.9,
+        "RecipeServings": 8.0,
+        "matched": [
+          "garlic"
+        ],
+        "missing": [
+          "chicken breasts"
+        ],
+        "coverage": 0.5,
+        "utilization": 0.25,
+        "score": 0.375,
+        "latent_similarity": 0.4841611087322235,
+        "hybrid_score": 0.46677013859152794
+      },
+      {
+        "id": 434883,
+        "name": "Quick and Easy Italian Chicken and Rice",
+        "ingredients": [
+          "boneless skinless chicken breasts",
+          "rice"
+        ],
+        "original_ingredients": [
+          "boneless skinless chicken breasts",
+          "rice"
+        ],
+        "quantities": null,
+        "steps": [
+          "Throw chicken, peppers, onions, and corn into frying pan and cook until chicken is done.",
+          "Boil rice according to directions. The 10-minute rice should be done by the time the chicken and vegetables finish cooking.",
+          "Add rice, dressing and seasoning to frying pan.",
+          "Simmer about 3-5 minutes and serve."
+        ],
+        "minutes": 25,
+        "category": "One Dish Meal",
+        "keywords": [
+          "Chicken Breast",
+          "Chicken",
+          "Poultry",
+          "Corn",
+          "Vegetable",
+          "Meat",
+          "< 30 Mins"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 1.0,
+        "Calories": 330.5,
+        "ProteinContent": 13.6,
+        "RecipeServings": null,
+        "matched": [
+          "rice"
+        ],
+        "missing": [
+          "boneless skinless chicken breasts"
+        ],
+        "coverage": 0.5,
+        "utilization": 0.25,
+        "score": 0.375,
+        "latent_similarity": 0.4731966555118561,
+        "hybrid_score": 0.465399581938982
+      },
+      {
+        "id": 37561,
+        "name": "Easy marinade",
+        "ingredients": [
+          "garlic",
+          "salsa verde"
+        ],
+        "original_ingredients": [
+          "salsa verde",
+          "garlic"
+        ],
+        "quantities": [
+          "1",
+          "3"
+        ],
+        "steps": [
+          "Mix together and mariniate 2 hours.",
+          "Tip: leave on the steaks after marinating.",
+          "It carmalizes great under fire."
+        ],
+        "minutes": 5,
+        "category": "Mexican",
+        "keywords": [
+          "Low Protein",
+          "Low Cholesterol",
+          "Healthy",
+          "< 15 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 15.8,
+        "ProteinContent": 0.8,
+        "RecipeServings": 4.0,
+        "matched": [
+          "garlic"
+        ],
+        "missing": [
+          "salsa verde"
+        ],
+        "coverage": 0.5,
+        "utilization": 0.25,
+        "score": 0.375,
+        "latent_similarity": 0.2358056604862213,
+        "hybrid_score": 0.43572570756077766
+      },
+      {
+        "id": 37331,
+        "name": "Sauteed Peas With Mushrooms and Garlic",
+        "ingredients": [
+          "butter",
+          "garlic"
+        ],
+        "original_ingredients": [
+          "garlic cloves",
+          "butter"
+        ],
+        "quantities": null,
+        "steps": [
+          "Melt butter in skillet.",
+          "Add mushrooms and garlic.",
+          "Saute until mushrooms are tender, about 5 minutes.",
+          "Add frozen peas and stir to coat.",
+          "Cover pan tightly and simmer for approx 15 minutes, or until peas are tender, stirring occasionally.",
+          "Salt and pepper to taste."
+        ],
+        "minutes": 20,
+        "category": "Vegetable",
+        "keywords": [
+          "< 30 Mins",
+          "Stove Top",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 17.0,
+        "Calories": 203.8,
+        "ProteinContent": 7.9,
+        "RecipeServings": null,
+        "matched": [
+          "garlic"
+        ],
+        "missing": [
+          "butter"
+        ],
+        "coverage": 0.5,
+        "utilization": 0.25,
+        "score": 0.375,
+        "latent_similarity": 0.10291816294193268,
+        "hybrid_score": 0.4191147703677416
+      },
+      {
+        "id": 197529,
+        "name": "Sava",
+        "ingredients": [
+          "garlic",
+          "margarine"
+        ],
+        "original_ingredients": [
+          "margarine",
+          "garlic clove"
+        ],
+        "quantities": null,
+        "steps": [
+          "Melt margarine over a gentle heat.",
+          "add soya flour and cook until slightly thickened.",
+          "remove from heat and stir in garlic and yeast extract. pour into a container and chill."
+        ],
+        "minutes": 10,
+        "category": "Vegan",
+        "keywords": [
+          "< 15 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 289.9,
+        "ProteinContent": 8.9,
+        "RecipeServings": 4.0,
+        "matched": [
+          "garlic"
+        ],
+        "missing": [
+          "margarine"
+        ],
+        "coverage": 0.5,
+        "utilization": 0.25,
+        "score": 0.375,
+        "latent_similarity": 0.09062029421329498,
+        "hybrid_score": 0.4175775367766619
+      }
+    ]
+  },
+  {
+    "inventory": [
+      "banana",
+      "milk",
+      "egg",
+      "flour"
+    ],
+    "predictions": [
+      {
+        "ingredient": "baking powder",
+        "model_score": 0.9101
+      },
+      {
+        "ingredient": "sugar",
+        "model_score": 0.8923
+      },
+      {
+        "ingredient": "salt",
+        "model_score": 0.8892
+      },
+      {
+        "ingredient": "butter",
+        "model_score": 0.8178
+      },
+      {
+        "ingredient": "vanilla",
+        "model_score": 0.5451
+      }
+    ],
+    "baseline": [
+      {
+        "id": 495485,
+        "name": "Simply Potatoes Diced Potatoes W/Onion-Sausage Scallop #5FIX",
+        "ingredients": [
+          "egg",
+          "flour",
+          "milk"
+        ],
+        "original_ingredients": [
+          "eggs",
+          "milk",
+          "flour"
+        ],
+        "quantities": null,
+        "steps": [
+          "In large frying pan, saute sausage and potatoes with onions until sausage no longer pink and potatoes slightly brown.",
+          "Preheat oven 350*.",
+          "Pour eggs, milk and flour into bowl or jar with lid. Mix well.",
+          "Pour browned sausage and potatoes into 9 X 13 baking pan.",
+          "Pour egg,milk, flour mixture over.",
+          "Poke holes with knife throughout the mixture, so the liquid can.",
+          "run down through the sausage and potatoes.",
+          "Bake 35 minutes."
+        ],
+        "minutes": 45,
+        "category": "One Dish Meal",
+        "keywords": [
+          "Pork",
+          "Potato",
+          "Vegetable",
+          "Meat",
+          "Kid Friendly",
+          "Weeknight",
+          "< 60 Mins",
+          "Easy",
+          "Inexpensive"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 187.7,
+        "ProteinContent": 9.6,
+        "RecipeServings": null,
+        "matched": [
+          "egg",
+          "flour",
+          "milk"
+        ],
+        "missing": [],
+        "coverage": 1.0,
+        "utilization": 0.75,
+        "score": 0.9249999999999999
+      },
+      {
+        "id": 454323,
+        "name": "Chinese Rice Cakes",
+        "ingredients": [
+          "egg",
+          "flour"
+        ],
+        "original_ingredients": [
+          "egg",
+          "flour"
+        ],
+        "quantities": null,
+        "steps": [
+          "If your rice has any large items (like whole shrimp) pull these out and chop into small pieces.  Add back to rice.",
+          "Put rice in a mixing bowl.  Add egg, and mix to coat rice.  If the rice is not well coated, add another egg.",
+          "Stir in flour. The mixture should be fairly loose, but not runny.",
+          "Heat enough oil to coat the bottom of a non-stick skillet over medium heat.",
+          "Drop the rice mixture by tablespoons into hot oil.  Gently flatten each spoonful with the back of a spoon, so that it is about 1/4 inch thick.",
+          "Cook until the bottom is golden brown, then flip and cook the other side.",
+          "Remove to a rack covered with paper towels to drain any excess oil.",
+          "Serve immediately with your choice of dipping sauce, or cool completely before adding to your bento box."
+        ],
+        "minutes": 12,
+        "category": "Lunch/Snacks",
+        "keywords": [
+          "Rice",
+          "Chinese",
+          "Asian",
+          "< 15 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 1.0,
+        "Calories": 25.0,
+        "ProteinContent": 1.8,
+        "RecipeServings": 4.0,
+        "matched": [
+          "egg",
+          "flour"
+        ],
+        "missing": [],
+        "coverage": 1.0,
+        "utilization": 0.5,
+        "score": 0.85
+      },
+      {
+        "id": 17655,
+        "name": "Bite Size Steak",
+        "ingredients": [
+          "egg",
+          "flour"
+        ],
+        "original_ingredients": [
+          "flour",
+          "eggs"
+        ],
+        "quantities": null,
+        "steps": [
+          "Salt and pepper the steak and cut in pieces about 1 1/2 in.",
+          "Put flour in shallow container.",
+          "Beat eggs in shallow bowl.",
+          "Put bread crumbs in shallow container.",
+          "Roll steak in flour, eggs, then breadcrumbs.",
+          "Drop in to hot oil 375* and cook about 3-5 min, depending how well you want it done."
+        ],
+        "minutes": 25,
+        "category": "Meat",
+        "keywords": [
+          "Healthy",
+          "< 30 Mins",
+          "Deep Fried"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 12.0,
+        "Calories": 167.5,
+        "ProteinContent": 6.2,
+        "RecipeServings": 6.0,
+        "matched": [
+          "egg",
+          "flour"
+        ],
+        "missing": [],
+        "coverage": 1.0,
+        "utilization": 0.5,
+        "score": 0.85
+      },
+      {
+        "id": 533633,
+        "name": "3-2-1 Muffins",
+        "ingredients": [
+          "banana",
+          "egg"
+        ],
+        "original_ingredients": [
+          "bananas",
+          "eggs"
+        ],
+        "quantities": null,
+        "steps": [
+          "Preheat oven to 350 degrees.  Mash up your ripe bananas in a mixing bowl.  Add eggs and cake mix.",
+          "Pour evenly into a muffin tin (sprayed with your favorite non-stick spray).  Bake for approximately 22 minutes.",
+          "You can use any cake mix - but I recommend Spice Cake, Yellow Cake or Chocolate Cake.  Add chocolate chips and/or nuts if you like.  Easy and good!  I like that you don't need any oil for this recipe.  You can make 12 larger muffins (fill each 3/4 full)  - or 18 smaller muffins (fill each half-way)."
+        ],
+        "minutes": 27,
+        "category": "Quick Breads",
+        "keywords": [
+          "Breads",
+          "Healthy",
+          "< 30 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 192.8,
+        "ProteinContent": 3.0,
+        "RecipeServings": 12.0,
+        "matched": [
+          "banana",
+          "egg"
+        ],
+        "missing": [],
+        "coverage": 1.0,
+        "utilization": 0.5,
+        "score": 0.85
+      },
+      {
+        "id": 445322,
+        "name": "Chocolate Cake in a Mug",
+        "ingredients": [
+          "egg",
+          "flour",
+          "milk",
+          "sugar"
+        ],
+        "original_ingredients": [
+          "sugar",
+          "flour",
+          "egg",
+          "milk"
+        ],
+        "quantities": null,
+        "steps": [
+          "Mix dry ingredients very well in mug.",
+          "Add egg and mix well or you will have bits of egg white in your cake.",
+          "Add liquids and mix well. Make sure you have no pockets of dry ingredients remaining.",
+          "Microwave on high about 2 minutes.  Cake is done 15 - 30 seconds after rising."
+        ],
+        "minutes": 12,
+        "category": "Dessert",
+        "keywords": [
+          "Kid Friendly",
+          "Sweet",
+          "< 15 Mins",
+          "Beginner Cook",
+          "Easy",
+          "Inexpensive",
+          "From Scratch"
+        ],
+        "AggregatedRating": 4.5,
+        "ReviewCount": 11.0,
+        "Calories": 337.3,
+        "ProteinContent": 6.6,
+        "RecipeServings": 2.0,
+        "matched": [
+          "egg",
+          "flour",
+          "milk"
+        ],
+        "missing": [
+          "sugar"
+        ],
+        "coverage": 0.75,
+        "utilization": 0.75,
+        "score": 0.6999999999999998
+      }
+    ],
+    "hybrid": [
+      {
+        "id": 495485,
+        "name": "Simply Potatoes Diced Potatoes W/Onion-Sausage Scallop #5FIX",
+        "ingredients": [
+          "egg",
+          "flour",
+          "milk"
+        ],
+        "original_ingredients": [
+          "eggs",
+          "milk",
+          "flour"
+        ],
+        "quantities": null,
+        "steps": [
+          "In large frying pan, saute sausage and potatoes with onions until sausage no longer pink and potatoes slightly brown.",
+          "Preheat oven 350*.",
+          "Pour eggs, milk and flour into bowl or jar with lid. Mix well.",
+          "Pour browned sausage and potatoes into 9 X 13 baking pan.",
+          "Pour egg,milk, flour mixture over.",
+          "Poke holes with knife throughout the mixture, so the liquid can.",
+          "run down through the sausage and potatoes.",
+          "Bake 35 minutes."
+        ],
+        "minutes": 45,
+        "category": "One Dish Meal",
+        "keywords": [
+          "Pork",
+          "Potato",
+          "Vegetable",
+          "Meat",
+          "Kid Friendly",
+          "Weeknight",
+          "< 60 Mins",
+          "Easy",
+          "Inexpensive"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 187.7,
+        "ProteinContent": 9.6,
+        "RecipeServings": null,
+        "matched": [
+          "egg",
+          "flour",
+          "milk"
+        ],
+        "missing": [],
+        "coverage": 1.0,
+        "utilization": 0.75,
+        "score": 0.9249999999999999,
+        "latent_similarity": 0.7952274680137634,
+        "hybrid_score": 0.9181534335017204
+      },
+      {
+        "id": 533633,
+        "name": "3-2-1 Muffins",
+        "ingredients": [
+          "banana",
+          "egg"
+        ],
+        "original_ingredients": [
+          "bananas",
+          "eggs"
+        ],
+        "quantities": null,
+        "steps": [
+          "Preheat oven to 350 degrees.  Mash up your ripe bananas in a mixing bowl.  Add eggs and cake mix.",
+          "Pour evenly into a muffin tin (sprayed with your favorite non-stick spray).  Bake for approximately 22 minutes.",
+          "You can use any cake mix - but I recommend Spice Cake, Yellow Cake or Chocolate Cake.  Add chocolate chips and/or nuts if you like.  Easy and good!  I like that you don't need any oil for this recipe.  You can make 12 larger muffins (fill each 3/4 full)  - or 18 smaller muffins (fill each half-way)."
+        ],
+        "minutes": 27,
+        "category": "Quick Breads",
+        "keywords": [
+          "Breads",
+          "Healthy",
+          "< 30 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 192.8,
+        "ProteinContent": 3.0,
+        "RecipeServings": 12.0,
+        "matched": [
+          "banana",
+          "egg"
+        ],
+        "missing": [],
+        "coverage": 1.0,
+        "utilization": 0.5,
+        "score": 0.85,
+        "latent_similarity": 0.8198449611663818,
+        "hybrid_score": 0.8649806201457977
+      },
+      {
+        "id": 17655,
+        "name": "Bite Size Steak",
+        "ingredients": [
+          "egg",
+          "flour"
+        ],
+        "original_ingredients": [
+          "flour",
+          "eggs"
+        ],
+        "quantities": null,
+        "steps": [
+          "Salt and pepper the steak and cut in pieces about 1 1/2 in.",
+          "Put flour in shallow container.",
+          "Beat eggs in shallow bowl.",
+          "Put bread crumbs in shallow container.",
+          "Roll steak in flour, eggs, then breadcrumbs.",
+          "Drop in to hot oil 375* and cook about 3-5 min, depending how well you want it done."
+        ],
+        "minutes": 25,
+        "category": "Meat",
+        "keywords": [
+          "Healthy",
+          "< 30 Mins",
+          "Deep Fried"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 12.0,
+        "Calories": 167.5,
+        "ProteinContent": 6.2,
+        "RecipeServings": 6.0,
+        "matched": [
+          "egg",
+          "flour"
+        ],
+        "missing": [],
+        "coverage": 1.0,
+        "utilization": 0.5,
+        "score": 0.85,
+        "latent_similarity": 0.6867800354957581,
+        "hybrid_score": 0.8483475044369697
+      },
+      {
+        "id": 454323,
+        "name": "Chinese Rice Cakes",
+        "ingredients": [
+          "egg",
+          "flour"
+        ],
+        "original_ingredients": [
+          "egg",
+          "flour"
+        ],
+        "quantities": null,
+        "steps": [
+          "If your rice has any large items (like whole shrimp) pull these out and chop into small pieces.  Add back to rice.",
+          "Put rice in a mixing bowl.  Add egg, and mix to coat rice.  If the rice is not well coated, add another egg.",
+          "Stir in flour. The mixture should be fairly loose, but not runny.",
+          "Heat enough oil to coat the bottom of a non-stick skillet over medium heat.",
+          "Drop the rice mixture by tablespoons into hot oil.  Gently flatten each spoonful with the back of a spoon, so that it is about 1/4 inch thick.",
+          "Cook until the bottom is golden brown, then flip and cook the other side.",
+          "Remove to a rack covered with paper towels to drain any excess oil.",
+          "Serve immediately with your choice of dipping sauce, or cool completely before adding to your bento box."
+        ],
+        "minutes": 12,
+        "category": "Lunch/Snacks",
+        "keywords": [
+          "Rice",
+          "Chinese",
+          "Asian",
+          "< 15 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 1.0,
+        "Calories": 25.0,
+        "ProteinContent": 1.8,
+        "RecipeServings": 4.0,
+        "matched": [
+          "egg",
+          "flour"
+        ],
+        "missing": [],
+        "coverage": 1.0,
+        "utilization": 0.5,
+        "score": 0.85,
+        "latent_similarity": 0.6867800354957581,
+        "hybrid_score": 0.8483475044369697
+      },
+      {
+        "id": 445322,
+        "name": "Chocolate Cake in a Mug",
+        "ingredients": [
+          "egg",
+          "flour",
+          "milk",
+          "sugar"
+        ],
+        "original_ingredients": [
+          "sugar",
+          "flour",
+          "egg",
+          "milk"
+        ],
+        "quantities": null,
+        "steps": [
+          "Mix dry ingredients very well in mug.",
+          "Add egg and mix well or you will have bits of egg white in your cake.",
+          "Add liquids and mix well. Make sure you have no pockets of dry ingredients remaining.",
+          "Microwave on high about 2 minutes.  Cake is done 15 - 30 seconds after rising."
+        ],
+        "minutes": 12,
+        "category": "Dessert",
+        "keywords": [
+          "Kid Friendly",
+          "Sweet",
+          "< 15 Mins",
+          "Beginner Cook",
+          "Easy",
+          "Inexpensive",
+          "From Scratch"
+        ],
+        "AggregatedRating": 4.5,
+        "ReviewCount": 11.0,
+        "Calories": 337.3,
+        "ProteinContent": 6.6,
+        "RecipeServings": 2.0,
+        "matched": [
+          "egg",
+          "flour",
+          "milk"
+        ],
+        "missing": [
+          "sugar"
+        ],
+        "coverage": 0.75,
+        "utilization": 0.75,
+        "score": 0.6999999999999998,
+        "latent_similarity": 0.7978305816650391,
+        "hybrid_score": 0.7497288227081298
+      }
+    ]
+  },
+  {
+    "inventory": [
+      "potato",
+      "onion",
+      "butter",
+      "cheese"
+    ],
+    "predictions": [
+      {
+        "ingredient": "milk",
+        "model_score": 0.9439
+      },
+      {
+        "ingredient": "flour",
+        "model_score": 0.6714
+      },
+      {
+        "ingredient": "carrot",
+        "model_score": 0.5508
+      },
+      {
+        "ingredient": "salt",
+        "model_score": 0.4653
+      },
+      {
+        "ingredient": "sour cream",
+        "model_score": 0.378
+      }
+    ],
+    "baseline": [
+      {
+        "id": 296570,
+        "name": "Garlic Mini Potatoes",
+        "ingredients": [
+          "butter",
+          "potato"
+        ],
+        "original_ingredients": [
+          "potatoes",
+          "butter"
+        ],
+        "quantities": null,
+        "steps": [
+          "Boil potatoes in water until tender.",
+          "Drain water and add butter and seasoning.",
+          "Saute for 10 minutes."
+        ],
+        "minutes": 25,
+        "category": "Potato",
+        "keywords": [
+          "Vegetable",
+          "< 30 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 2.0,
+        "Calories": 810.9,
+        "ProteinContent": 20.6,
+        "RecipeServings": 4.0,
+        "matched": [
+          "butter",
+          "potato"
+        ],
+        "missing": [],
+        "coverage": 1.0,
+        "utilization": 0.5,
+        "score": 0.85
+      },
+      {
+        "id": 4111,
+        "name": "Potato Lasagna",
+        "ingredients": [
+          "butter",
+          "onion",
+          "potato",
+          "sharp cheddar cheese"
+        ],
+        "original_ingredients": [
+          "potato",
+          "butter",
+          "sharp cheddar cheese",
+          "onions"
+        ],
+        "quantities": null,
+        "steps": [
+          "Make lasagna first. Boil for 8 minutes (slightly hard); rinse with cold water,  drain and let sit. Make mashed potatoes; saute 5 onions and 1 to 21 1/2 cups  margarine on low heat until onions are soft. Grat e Cheddar cheese and add to  potatoes; add onions and butter mixture. (Leave a little out to spread on top  when through layering.) In 9 x 13-inch pan, layer butter on bottom of pan, then  lasagna noodles, then potato mixture. After 3 layers (lasagna on top), spread  remaining butter and onions on top.",
+          "Cover with foil and bake at 350 degrees for  about 30 to 40 minutes.",
+          "Note: The layers of the potato mix should not be more  than 1/2-inch deep."
+        ],
+        "minutes": 0,
+        "category": "Potato",
+        "keywords": [
+          "Vegetable",
+          "European",
+          "< 15 Mins",
+          "Oven",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 1.0,
+        "Calories": 4043.4,
+        "ProteinContent": 92.7,
+        "RecipeServings": 1.0,
+        "matched": [
+          "butter",
+          "onion",
+          "potato"
+        ],
+        "missing": [
+          "sharp cheddar cheese"
+        ],
+        "coverage": 0.75,
+        "utilization": 0.75,
+        "score": 0.6999999999999998
+      },
+      {
+        "id": 210850,
+        "name": "Boulangerie Potatoes",
+        "ingredients": [
+          "butter",
+          "olive oil",
+          "onion",
+          "potato"
+        ],
+        "original_ingredients": [
+          "potatoes",
+          "olive oil",
+          "onion",
+          "butter"
+        ],
+        "quantities": null,
+        "steps": [
+          "Sauté the potatoes in hot oil until golden; drain.",
+          "Sauté the onions in the butter until soft.",
+          "Layer the potatoes and onions in a baking dish.",
+          "Add the stock and garnish. Bake at 350 degrees for 1 hour.  This is best in a stoneware casserole dish."
+        ],
+        "minutes": 30,
+        "category": "Potato",
+        "keywords": [
+          "Vegetable",
+          "Low Protein",
+          "< 30 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 381.1,
+        "ProteinContent": 4.4,
+        "RecipeServings": 8.0,
+        "matched": [
+          "butter",
+          "onion",
+          "potato"
+        ],
+        "missing": [
+          "olive oil"
+        ],
+        "coverage": 0.75,
+        "utilization": 0.75,
+        "score": 0.6999999999999998
+      },
+      {
+        "id": 4110,
+        "name": "Lasagna Pierogi",
+        "ingredients": [
+          "butter",
+          "cheese",
+          "evaporated milk",
+          "margarine",
+          "onion",
+          "potato"
+        ],
+        "original_ingredients": [
+          "potatoes",
+          "onions",
+          "butter",
+          "margarine",
+          "cheese",
+          "evaporated milk"
+        ],
+        "quantities": [
+          "7",
+          "2",
+          "6 -8",
+          "1",
+          "1",
+          "1"
+        ],
+        "steps": [
+          "Cook lasagna and drain.",
+          "Chop onions and cook in butter or margarine only until  clear, but not brown. Saute on low heat.",
+          "Cook and mash potatoes; add cheese to  potatoes.",
+          "Spread 2 pieces of lasagna on bottom of 9 x 13-inch pan.",
+          "Spread  potatoes with cheese over top of lasagna, then spread butter and onions over  potatoes and start over with layer of lasagna, etc. End with layer of lasagna.",
+          "Then pour can of Pet milk over top and bake in oven at 350 degrees until milk  bubbles.",
+          "Cut in squares and serve with sour cream.",
+          "Sprinkle paprika on top of  potatoes (optional)"
+        ],
+        "minutes": 0,
+        "category": "One Dish Meal",
+        "keywords": [
+          "European",
+          "< 15 Mins",
+          "Oven"
+        ],
+        "AggregatedRating": 4.5,
+        "ReviewCount": 5.0,
+        "Calories": 620.9,
+        "ProteinContent": 13.5,
+        "RecipeServings": null,
+        "matched": [
+          "butter",
+          "cheese",
+          "onion",
+          "potato"
+        ],
+        "missing": [
+          "evaporated milk",
+          "margarine"
+        ],
+        "coverage": 0.6666666666666666,
+        "utilization": 1.0,
+        "score": 0.6666666666666666
+      },
+      {
+        "id": 197148,
+        "name": "Tex  Mex  Green  Beans",
+        "ingredients": [
+          "butter",
+          "onion",
+          "rotel"
+        ],
+        "original_ingredients": [
+          "rotel",
+          "butter",
+          "onion"
+        ],
+        "quantities": null,
+        "steps": [
+          "In pan, melt butter and sauté onion.",
+          "Add beans, Rotel, and jalapenos; simmer for about 15 or 30 minutes.",
+          "Serve warm."
+        ],
+        "minutes": 10,
+        "category": "Beans",
+        "keywords": [
+          "Vegetable",
+          "Mexican",
+          "Low Protein",
+          "Low Cholesterol",
+          "< 15 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 1.0,
+        "Calories": 74.7,
+        "ProteinContent": 2.4,
+        "RecipeServings": 4.0,
+        "matched": [
+          "butter",
+          "onion"
+        ],
+        "missing": [
+          "rotel"
+        ],
+        "coverage": 0.6666666666666666,
+        "utilization": 0.5,
+        "score": 0.5666666666666665
+      }
+    ],
+    "hybrid": [
+      {
+        "id": 296570,
+        "name": "Garlic Mini Potatoes",
+        "ingredients": [
+          "butter",
+          "potato"
+        ],
+        "original_ingredients": [
+          "potatoes",
+          "butter"
+        ],
+        "quantities": null,
+        "steps": [
+          "Boil potatoes in water until tender.",
+          "Drain water and add butter and seasoning.",
+          "Saute for 10 minutes."
+        ],
+        "minutes": 25,
+        "category": "Potato",
+        "keywords": [
+          "Vegetable",
+          "< 30 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 2.0,
+        "Calories": 810.9,
+        "ProteinContent": 20.6,
+        "RecipeServings": 4.0,
+        "matched": [
+          "butter",
+          "potato"
+        ],
+        "missing": [],
+        "coverage": 1.0,
+        "utilization": 0.5,
+        "score": 0.85,
+        "latent_similarity": 0.8140602111816406,
+        "hybrid_score": 0.864257526397705
+      },
+      {
+        "id": 210850,
+        "name": "Boulangerie Potatoes",
+        "ingredients": [
+          "butter",
+          "olive oil",
+          "onion",
+          "potato"
+        ],
+        "original_ingredients": [
+          "potatoes",
+          "olive oil",
+          "onion",
+          "butter"
+        ],
+        "quantities": null,
+        "steps": [
+          "Sauté the potatoes in hot oil until golden; drain.",
+          "Sauté the onions in the butter until soft.",
+          "Layer the potatoes and onions in a baking dish.",
+          "Add the stock and garnish. Bake at 350 degrees for 1 hour.  This is best in a stoneware casserole dish."
+        ],
+        "minutes": 30,
+        "category": "Potato",
+        "keywords": [
+          "Vegetable",
+          "Low Protein",
+          "< 30 Mins",
+          "Easy"
+        ],
+        "AggregatedRating": null,
+        "ReviewCount": null,
+        "Calories": 381.1,
+        "ProteinContent": 4.4,
+        "RecipeServings": 8.0,
+        "matched": [
+          "butter",
+          "onion",
+          "potato"
+        ],
+        "missing": [
+          "olive oil"
+        ],
+        "coverage": 0.75,
+        "utilization": 0.75,
+        "score": 0.6999999999999998,
+        "latent_similarity": 0.7842495441436768,
+        "hybrid_score": 0.7480311930179595
+      },
+      {
+        "id": 4111,
+        "name": "Potato Lasagna",
+        "ingredients": [
+          "butter",
+          "onion",
+          "potato",
+          "sharp cheddar cheese"
+        ],
+        "original_ingredients": [
+          "potato",
+          "butter",
+          "sharp cheddar cheese",
+          "onions"
+        ],
+        "quantities": null,
+        "steps": [
+          "Make lasagna first. Boil for 8 minutes (slightly hard); rinse with cold water,  drain and let sit. Make mashed potatoes; saute 5 onions and 1 to 21 1/2 cups  margarine on low heat until onions are soft. Grat e Cheddar cheese and add to  potatoes; add onions and butter mixture. (Leave a little out to spread on top  when through layering.) In 9 x 13-inch pan, layer butter on bottom of pan, then  lasagna noodles, then potato mixture. After 3 layers (lasagna on top), spread  remaining butter and onions on top.",
+          "Cover with foil and bake at 350 degrees for  about 30 to 40 minutes.",
+          "Note: The layers of the potato mix should not be more  than 1/2-inch deep."
+        ],
+        "minutes": 0,
+        "category": "Potato",
+        "keywords": [
+          "Vegetable",
+          "European",
+          "< 15 Mins",
+          "Oven",
+          "Easy"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 1.0,
+        "Calories": 4043.4,
+        "ProteinContent": 92.7,
+        "RecipeServings": 1.0,
+        "matched": [
+          "butter",
+          "onion",
+          "potato"
+        ],
+        "missing": [
+          "sharp cheddar cheese"
+        ],
+        "coverage": 0.75,
+        "utilization": 0.75,
+        "score": 0.6999999999999998,
+        "latent_similarity": 0.7669476270675659,
+        "hybrid_score": 0.7458684533834457
+      },
+      {
+        "id": 4110,
+        "name": "Lasagna Pierogi",
+        "ingredients": [
+          "butter",
+          "cheese",
+          "evaporated milk",
+          "margarine",
+          "onion",
+          "potato"
+        ],
+        "original_ingredients": [
+          "potatoes",
+          "onions",
+          "butter",
+          "margarine",
+          "cheese",
+          "evaporated milk"
+        ],
+        "quantities": [
+          "7",
+          "2",
+          "6 -8",
+          "1",
+          "1",
+          "1"
+        ],
+        "steps": [
+          "Cook lasagna and drain.",
+          "Chop onions and cook in butter or margarine only until  clear, but not brown. Saute on low heat.",
+          "Cook and mash potatoes; add cheese to  potatoes.",
+          "Spread 2 pieces of lasagna on bottom of 9 x 13-inch pan.",
+          "Spread  potatoes with cheese over top of lasagna, then spread butter and onions over  potatoes and start over with layer of lasagna, etc. End with layer of lasagna.",
+          "Then pour can of Pet milk over top and bake in oven at 350 degrees until milk  bubbles.",
+          "Cut in squares and serve with sour cream.",
+          "Sprinkle paprika on top of  potatoes (optional)"
+        ],
+        "minutes": 0,
+        "category": "One Dish Meal",
+        "keywords": [
+          "European",
+          "< 15 Mins",
+          "Oven"
+        ],
+        "AggregatedRating": 4.5,
+        "ReviewCount": 5.0,
+        "Calories": 620.9,
+        "ProteinContent": 13.5,
+        "RecipeServings": null,
+        "matched": [
+          "butter",
+          "cheese",
+          "onion",
+          "potato"
+        ],
+        "missing": [
+          "evaporated milk",
+          "margarine"
+        ],
+        "coverage": 0.6666666666666666,
+        "utilization": 1.0,
+        "score": 0.6666666666666666,
+        "latent_similarity": 0.8117605447769165,
+        "hybrid_score": 0.7264700680971146
+      },
+      {
+        "id": 15497,
+        "name": "Veal Schnitzel Parmigiana",
+        "ingredients": [
+          "beef schnitzel",
+          "butter",
+          "cheese"
+        ],
+        "original_ingredients": [
+          "beef schnitzel",
+          "butter",
+          "cheese"
+        ],
+        "quantities": null,
+        "steps": [
+          "Shallow fry the veal schnitzels on the stove.",
+          "Use medium heat for about 3-5 minutes on each side or until they look nicely cooked.",
+          "Remove from heat and spread pasta sauce over the top of the schnitzels.",
+          "(make sure the sauce is spread evenly and not too thin or thick) Sprinkle the grated cheese over the pasta sauce and place in a microwave for 1 minute so that the cheese is nicely melted.",
+          "Serve with a nice green salad and a bread roll."
+        ],
+        "minutes": 25,
+        "category": "Veal",
+        "keywords": [
+          "Meat",
+          "< 30 Mins",
+          "Stove Top"
+        ],
+        "AggregatedRating": 5.0,
+        "ReviewCount": 3.0,
+        "Calories": 267.4,
+        "ProteinContent": 5.6,
+        "RecipeServings": 4.0,
+        "matched": [
+          "butter",
+          "cheese"
+        ],
+        "missing": [
+          "beef schnitzel"
+        ],
+        "coverage": 0.6666666666666666,
+        "utilization": 0.5,
+        "score": 0.5666666666666665,
+        "latent_similarity": 0.8210251331329346,
+        "hybrid_score": 0.6526281416416168
+      }
+    ]
+  }
+]

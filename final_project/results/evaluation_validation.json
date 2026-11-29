@@ -1,0 +1,54 @@
+{
+  "split": "validation",
+  "sample_size": 200,
+  "ingredient_precision_at_10": 0.1095,
+  "ingredient_recall_at_10": 0.4334166666666667,
+  "recommendation_metrics": [
+    {
+      "alpha": 0.0,
+      "precision_at_5": 0.322,
+      "coverage": 0.6884,
+      "utilization": 0.3995,
+      "missing": 1.018,
+      "returned": 5,
+      "latency_ms": 43.6356
+    },
+    {
+      "alpha": 0.1,
+      "precision_at_5": 0.322,
+      "coverage": 0.6883,
+      "utilization": 0.4068,
+      "missing": 1.064,
+      "returned": 5,
+      "latency_ms": 67.4546
+    },
+    {
+      "alpha": 0.25,
+      "precision_at_5": 0.321,
+      "coverage": 0.6869,
+      "utilization": 0.4124,
+      "missing": 1.098,
+      "returned": 5,
+      "latency_ms": 70.675
+    },
+    {
+      "alpha": 0.5,
+      "precision_at_5": 0.311,
+      "coverage": 0.6699,
+      "utilization": 0.4384,
+      "missing": 1.308,
+      "returned": 5,
+      "latency_ms": 70.6449
+    },
+    {
+      "alpha": 1.0,
+      "precision_at_5": 0.079,
+      "coverage": 0.4096,
+      "utilization": 0.5003,
+      "missing": 4.819,
+      "returned": 5,
+      "latency_ms": 67.5393
+    }
+  ],
+  "best_alpha": 0.0
+}
