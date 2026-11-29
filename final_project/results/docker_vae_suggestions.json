@@ -1,0 +1,44 @@
+﻿{
+    "suggestions":  [
+                        {
+                            "ingredient":  "ground beef",
+                            "model_score":  0.824
+                        },
+                        {
+                            "ingredient":  "salt",
+                            "model_score":  0.7545
+                        },
+                        {
+                            "ingredient":  "butter",
+                            "model_score":  0.5994
+                        },
+                        {
+                            "ingredient":  "milk",
+                            "model_score":  0.555
+                        },
+                        {
+                            "ingredient":  "zucchini",
+                            "model_score":  0.5372
+                        },
+                        {
+                            "ingredient":  "olive oil",
+                            "model_score":  0.505
+                        },
+                        {
+                            "ingredient":  "water",
+                            "model_score":  0.4087
+                        },
+                        {
+                            "ingredient":  "garlic",
+                            "model_score":  0.4056
+                        },
+                        {
+                            "ingredient":  "cheddar cheese",
+                            "model_score":  0.3806
+                        },
+                        {
+                            "ingredient":  "potato",
+                            "model_score":  0.3768
+                        }
+                    ]
+}

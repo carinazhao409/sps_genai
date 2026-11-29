@@ -1,0 +1,17 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "53CD4171988995632C790A040327C977B5D4010F5205518692AA0C06D31E6ECB",
+        "Path":  "E:\\ColumbiaUniversity\\APAN5560\\sps_genai\\final_project\\data\\deployment\\test.jsonl"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "182BBDD44C29AAC1DAB5CB343001B17D8EFE6785DA05FD27EA97616E084E1FEF",
+        "Path":  "E:\\ColumbiaUniversity\\APAN5560\\sps_genai\\final_project\\data\\deployment\\train.jsonl"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "11D93AEA8948C20FF760D5CFDB329F5B871B601AA3CC1A85AE7D380B09DD6C12",
+        "Path":  "E:\\ColumbiaUniversity\\APAN5560\\sps_genai\\final_project\\data\\deployment\\validation.jsonl"
+    }
+]

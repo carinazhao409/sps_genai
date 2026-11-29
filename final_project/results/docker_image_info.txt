@@ -1,0 +1,2 @@
+﻿REPOSITORY   TAG       IMAGE ID       CREATED         SIZE
+fridge-ai    1.0       c968e9f7fb83   9 minutes ago   1.63GB

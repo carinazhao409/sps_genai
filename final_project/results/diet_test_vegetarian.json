@@ -1,0 +1,364 @@
+﻿{
+    "recipes":  [
+                    {
+                        "id":  483987,
+                        "name":  "Macarraca Salad",
+                        "ingredients":  [
+                                            "garlic",
+                                            "olive oil",
+                                            "onion",
+                                            "pepper",
+                                            "salt",
+                                            "tomato",
+                                            "vinegar"
+                                        ],
+                        "original_ingredients":  [
+                                                     "tomatoes",
+                                                     "pepper",
+                                                     "onion",
+                                                     "garlic clove",
+                                                     "salt",
+                                                     "olive oil",
+                                                     "vinegar"
+                                                 ],
+                        "quantities":  [
+                                           "1",
+                                           "1",
+                                           "1/2",
+                                           "1",
+                                           "1",
+                                           "1",
+                                           "1"
+                                       ],
+                        "steps":  [
+                                      "Mix tomato, pepper, onion, garlic, salt, olive oil and vinegar together.",
+                                      "Chill."
+                                  ],
+                        "minutes":  10,
+                        "category":  "Vegetable",
+                        "keywords":  [
+                                         "Spanish",
+                                         "European",
+                                         "Low Protein",
+                                         "Vegan",
+                                         "Low Cholesterol",
+                                         "Healthy",
+                                         "\u003c 15 Mins",
+                                         "Easy"
+                                     ],
+                        "AggregatedRating":  null,
+                        "ReviewCount":  null,
+                        "Calories":  38.7,
+                        "ProteinContent":  1.1,
+                        "RecipeServings":  2.0,
+                        "data_quality":  {
+                                             "status":  "count_consistent",
+                                             "ingredient_count":  7,
+                                             "quantity_count":  7
+                                         },
+                        "matched":  [
+                                        "olive oil",
+                                        "onion",
+                                        "salt",
+                                        "tomato"
+                                    ],
+                        "missing":  [
+                                        "garlic",
+                                        "pepper",
+                                        "vinegar"
+                                    ],
+                        "coverage":  0.5714285714285714,
+                        "utilization":  0.6666666666666666,
+                        "score":  0.44999999999999996,
+                        "quality_warning":  "Ingredient and quantity counts agree. Completeness is not independently verified."
+                    },
+                    {
+                        "id":  292124,
+                        "name":  "Ful Medames",
+                        "ingredients":  [
+                                            "fava beans",
+                                            "garlic",
+                                            "ground cumin",
+                                            "lemon",
+                                            "olive oil",
+                                            "onion",
+                                            "salt",
+                                            "tomato"
+                                        ],
+                        "original_ingredients":  [
+                                                     "fava beans",
+                                                     "tomatoes",
+                                                     "garlic cloves",
+                                                     "onion",
+                                                     "ground cumin",
+                                                     "lemon",
+                                                     "olive oil",
+                                                     "salt"
+                                                 ],
+                        "quantities":  [
+                                           "1 1/2",
+                                           "1",
+                                           "2 -3",
+                                           "1/2",
+                                           "1/2",
+                                           "1/2",
+                                           "1",
+                                           "1"
+                                       ],
+                        "steps":  [
+                                      "1.) Fry the onions until golden; add the garlic and cook until soft.",
+                                      "2.) Add the diced tomato, fava beans, and spices. Juice the lemon into the frying pan and cook through until hot.",
+                                      "3.) Serve with warm pita."
+                                  ],
+                        "minutes":  25,
+                        "category":  "Beans",
+                        "keywords":  [
+                                         "Egyptian",
+                                         "African",
+                                         "Vegan",
+                                         "Low Cholesterol",
+                                         "Healthy",
+                                         "\u003c 30 Mins",
+                                         "Easy",
+                                         "Inexpensive"
+                                     ],
+                        "AggregatedRating":  4.0,
+                        "ReviewCount":  1.0,
+                        "Calories":  234.4,
+                        "ProteinContent":  11.1,
+                        "RecipeServings":  2.0,
+                        "data_quality":  {
+                                             "status":  "count_consistent",
+                                             "ingredient_count":  8,
+                                             "quantity_count":  8
+                                         },
+                        "matched":  [
+                                        "olive oil",
+                                        "onion",
+                                        "salt",
+                                        "tomato"
+                                    ],
+                        "missing":  [
+                                        "fava beans",
+                                        "garlic",
+                                        "ground cumin",
+                                        "lemon"
+                                    ],
+                        "coverage":  0.5,
+                        "utilization":  0.6666666666666666,
+                        "score":  0.3499999999999999,
+                        "quality_warning":  "Ingredient and quantity counts agree. Completeness is not independently verified."
+                    },
+                    {
+                        "id":  168669,
+                        "name":  "Carrot, Apple. Orange",
+                        "ingredients":  [
+                                            "apple",
+                                            "carrot",
+                                            "orange"
+                                        ],
+                        "original_ingredients":  [
+                                                     "carrots",
+                                                     "apples",
+                                                     "orange"
+                                                 ],
+                        "quantities":  [
+                                           "3",
+                                           "2",
+                                           "1"
+                                       ],
+                        "steps":  [
+                                      "Scrub and trim carrots.",
+                                      "quarter the apples, peel the orange and cut into rough segments.",
+                                      "Juice the carrots and fruits, pour into glass and enjoy --  :)."
+                                  ],
+                        "minutes":  4,
+                        "category":  "Beverages",
+                        "keywords":  [
+                                         "Dessert",
+                                         "Oranges",
+                                         "Apple",
+                                         "Citrus",
+                                         "Fruit",
+                                         "Vegetable",
+                                         "Low Protein",
+                                         "Vegan",
+                                         "Low Cholesterol",
+                                         "Healthy",
+                                         "Mixer",
+                                         "\u003c 15 Mins",
+                                         "No Cook",
+                                         "Beginner Cook",
+                                         "Small Appliance",
+                                         "Easy",
+                                         "Inexpensive"
+                                     ],
+                        "AggregatedRating":  null,
+                        "ReviewCount":  null,
+                        "Calories":  280.1,
+                        "ProteinContent":  3.6,
+                        "RecipeServings":  1.0,
+                        "data_quality":  {
+                                             "status":  "count_consistent",
+                                             "ingredient_count":  3,
+                                             "quantity_count":  3
+                                         },
+                        "matched":  [
+                                        "carrot"
+                                    ],
+                        "missing":  [
+                                        "apple",
+                                        "orange"
+                                    ],
+                        "coverage":  0.3333333333333333,
+                        "utilization":  0.16666666666666666,
+                        "score":  0.18333333333333332,
+                        "quality_warning":  "Ingredient and quantity counts agree. Completeness is not independently verified."
+                    },
+                    {
+                        "id":  321273,
+                        "name":  "Tempeh Barbecue",
+                        "ingredients":  [
+                                            "barbecue sauce",
+                                            "onion",
+                                            "tempeh"
+                                        ],
+                        "original_ingredients":  [
+                                                     "tempeh",
+                                                     "onion",
+                                                     "barbecue sauce"
+                                                 ],
+                        "quantities":  [
+                                           "16",
+                                           "1",
+                                           "2"
+                                       ],
+                        "steps":  [
+                                      "Cut the tempeh into chunks. Steam over boiling water for 15 minutes. Place the tempeh and sliced onion in a deep dish and pour the barbecue sauce over it. Marinate in the refrigerator for at least one hour. Place on outdoor grill and cook until browned and heated through. (courtesy of tempehonline dot com ) Baste frequently with barbecue sauce. Can be cooked in a 350Â° F oven, covered for 30 minutes.",
+                                      "Yield: 4 servings.Per serving: 435 calories; 20 grams protein; 12 grams fat (38%); 60 grams carbohydrate; 13 grams fat; 950 mg sodium. courtesy of TempehOnline dot com.",
+                                      "Henk."
+                                  ],
+                        "minutes":  40,
+                        "category":  "Tempeh",
+                        "keywords":  [
+                                         "Soy/Tofu",
+                                         "Beans",
+                                         "Asian",
+                                         "Vegan",
+                                         "Low Cholesterol",
+                                         "Healthy",
+                                         "\u003c 60 Mins",
+                                         "Beginner Cook",
+                                         "Easy",
+                                         "Inexpensive"
+                                     ],
+                        "AggregatedRating":  null,
+                        "ReviewCount":  null,
+                        "Calories":  328.4,
+                        "ProteinContent":  23.6,
+                        "RecipeServings":  4.0,
+                        "data_quality":  {
+                                             "status":  "count_consistent",
+                                             "ingredient_count":  3,
+                                             "quantity_count":  3
+                                         },
+                        "matched":  [
+                                        "onion"
+                                    ],
+                        "missing":  [
+                                        "barbecue sauce",
+                                        "tempeh"
+                                    ],
+                        "coverage":  0.3333333333333333,
+                        "utilization":  0.16666666666666666,
+                        "score":  0.18333333333333332,
+                        "quality_warning":  "Ingredient and quantity counts agree. Completeness is not independently verified."
+                    },
+                    {
+                        "id":  326602,
+                        "name":  "Eggplant Salad",
+                        "ingredients":  [
+                                            "dried oregano leaves",
+                                            "eggplant",
+                                            "garlic",
+                                            "olive oil",
+                                            "onion",
+                                            "parsley",
+                                            "pepper",
+                                            "salt",
+                                            "tomato",
+                                            "white wine vinegar"
+                                        ],
+                        "original_ingredients":  [
+                                                     "eggplant",
+                                                     "onion",
+                                                     "white wine vinegar",
+                                                     "garlic clove",
+                                                     "dried oregano leaves",
+                                                     "salt",
+                                                     "pepper",
+                                                     "tomatoes",
+                                                     "parsley",
+                                                     "olive oil"
+                                                 ],
+                        "quantities":  [
+                                           "1",
+                                           "1",
+                                           "2",
+                                           "1",
+                                           "1/2",
+                                           "1/2",
+                                           "1/4",
+                                           "1",
+                                           "1/4",
+                                           "1/4"
+                                       ],
+                        "steps":  [
+                                      "Cut eggplant into 3/4-inch cubes (about 5 cups).",
+                                      "Heat small amount salted water (1/2 teaspoon salt to 1 cup water) to boiling.",
+                                      "Add eggplant.  Heat to boiling; reduce heat.  Cover and cook until tender, about 10 minutes; drain.",
+                                      "Place eggplant and onion in glass or plastic bowl.",
+                                      "Mix vinegar, garlic, oregano, salt and pepper; pour over eggplant and onion.",
+                                      "Toss.  Stir in tomato and parsley.",
+                                      "Cover and refrigerate at least 6 hours.  Just before serving, stir in oil."
+                                  ],
+                        "minutes":  40,
+                        "category":  "Vegetable",
+                        "keywords":  [
+                                         "European",
+                                         "Vegan",
+                                         "\u003c 60 Mins"
+                                     ],
+                        "AggregatedRating":  null,
+                        "ReviewCount":  null,
+                        "Calories":  168.6,
+                        "ProteinContent":  2.0,
+                        "RecipeServings":  null,
+                        "data_quality":  {
+                                             "status":  "count_consistent",
+                                             "ingredient_count":  10,
+                                             "quantity_count":  10
+                                         },
+                        "matched":  [
+                                        "olive oil",
+                                        "onion",
+                                        "salt",
+                                        "tomato"
+                                    ],
+                        "missing":  [
+                                        "dried oregano leaves",
+                                        "eggplant",
+                                        "garlic",
+                                        "parsley",
+                                        "pepper",
+                                        "white wine vinegar"
+                                    ],
+                        "coverage":  0.4,
+                        "utilization":  0.6666666666666666,
+                        "score":  0.17999999999999994,
+                        "quality_warning":  "Ingredient and quantity counts agree. Completeness is not independently verified."
+                    }
+                ],
+    "eligible_catalog":  216,
+    "notice":  "Coverage uses recorded ingredients only. Diet and cuisine filters use source tags, not verified dietary or allergy safety."
+}

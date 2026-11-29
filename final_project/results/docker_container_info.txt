@@ -1,0 +1,2 @@
+﻿CONTAINER ID   IMAGE           COMMAND                   CREATED         STATUS         PORTS                      NAMES
+f9efee50b215   fridge-ai:1.0   "python -m uvicorn f鈥?   5 minutes ago   Up 5 minutes   127.0.0.1:8001->8000/tcp   fridge-ai

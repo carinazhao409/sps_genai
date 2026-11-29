@@ -1,0 +1,6 @@
+{
+  "test_images": 1674,
+  "inference_accuracy": 0.967741935483871,
+  "original_test_accuracy": 0.967741935483871,
+  "accuracy_consistent": true
+}

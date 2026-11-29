@@ -1,0 +1,22 @@
+{
+  "source": "Food.com Recipes and Reviews",
+  "dataset_version": 2,
+  "raw_sha256": "7d564e2fabb9d50d101c4605bddec2612b5e10225778ab015ab68490452788c2",
+  "splits": {
+    "train": {
+      "records": 23554,
+      "bytes": 30207658,
+      "sha256": "182bbdd44c29aac1dab5cb343001b17d8efe6785da05fd27ea97616e084e1fef"
+    },
+    "validation": {
+      "records": 2947,
+      "bytes": 3784370,
+      "sha256": "11d93aea8948c20ff760d5cfdb329f5b871b601aa3cc1a85ae7d380b09dd6c12"
+    },
+    "test": {
+      "records": 2946,
+      "bytes": 3762003,
+      "sha256": "53cd4171988995632c790a040327c977b5d4010f5205518692aa0c06d31e6ecb"
+    }
+  }
+}

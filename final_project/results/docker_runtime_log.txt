@@ -1,0 +1,18 @@
+﻿INFO:     172.17.0.1:49012 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36562 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36810 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34368 - "POST /suggest HTTP/1.1" 200 OK
+INFO:     172.17.0.1:55032 - "POST /recognize HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33246 - "POST /recognize HTTP/1.1" 200 OK
+docker : INFO:     Started server process [1]
+所在位置 行:7 字符: 1
++ docker logs fridge-ai 2>&1 |
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO:     Started s 
+   erver process [1]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to
+ quit)

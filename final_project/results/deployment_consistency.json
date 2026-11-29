@@ -1,0 +1,20 @@
+{
+  "local_recipe_ids": [
+    286255,
+    369980,
+    313542,
+    462760,
+    483987
+  ],
+  "docker_recipe_ids": [
+    286255,
+    369980,
+    313542,
+    462760,
+    483987
+  ],
+  "recommendation_consistency": true,
+  "vae_consistency": true,
+  "cnn_consistency": true,
+  "all_passed": true
+}
