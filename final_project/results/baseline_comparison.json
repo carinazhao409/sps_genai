@@ -1,0 +1,426 @@
+{
+  "V1 Original Baseline": [
+    {
+      "id": 91471,
+      "name": "Lavender Body Scrub",
+      "ingredients": [
+        "salt"
+      ],
+      "original_ingredients": [
+        "salt"
+      ],
+      "quantities": null,
+      "steps": [
+        "Mix well.",
+        "Apply to wet skin.",
+        "Massage on skin in circular movements."
+      ],
+      "minutes": 1,
+      "category": "Bath/Beauty",
+      "keywords": [
+        "< 15 Mins",
+        "Easy"
+      ],
+      "AggregatedRating": 5.0,
+      "ReviewCount": 5.0,
+      "Calories": 0.0,
+      "ProteinContent": 0.0,
+      "RecipeServings": null,
+      "matched": [
+        "salt"
+      ],
+      "missing": [],
+      "coverage": 1.0,
+      "score": 1.0
+    },
+    {
+      "id": 151013,
+      "name": "Skin Toning Grapefruit Massage",
+      "ingredients": [
+        "olive oil"
+      ],
+      "original_ingredients": [
+        "olive oil"
+      ],
+      "quantities": null,
+      "steps": [
+        "Mix the ingredients together. Massage into problem areas.",
+        "Seal and store at room temperature."
+      ],
+      "minutes": 3,
+      "category": "Bath/Beauty",
+      "keywords": [
+        "< 15 Mins",
+        "Easy"
+      ],
+      "AggregatedRating": 5.0,
+      "ReviewCount": 2.0,
+      "Calories": 39.8,
+      "ProteinContent": 0.0,
+      "RecipeServings": null,
+      "matched": [
+        "olive oil"
+      ],
+      "missing": [],
+      "coverage": 1.0,
+      "score": 1.0
+    },
+    {
+      "id": 61047,
+      "name": "Salad Crunchie",
+      "ingredients": [
+        "olive oil"
+      ],
+      "original_ingredients": [
+        "olive oil"
+      ],
+      "quantities": null,
+      "steps": [
+        "Heat oil in a skillet.",
+        "Break spaghetti into 1 inch pieces and stirfry until golden.",
+        "Watch carefully!",
+        "Tip out and let cool."
+      ],
+      "minutes": 4,
+      "category": "Very Low Carbs",
+      "keywords": [
+        "Low Protein",
+        "Low Cholesterol",
+        "< 15 Mins",
+        "Easy"
+      ],
+      "AggregatedRating": null,
+      "ReviewCount": null,
+      "Calories": 0.0,
+      "ProteinContent": 0.0,
+      "RecipeServings": null,
+      "matched": [
+        "olive oil"
+      ],
+      "missing": [],
+      "coverage": 1.0,
+      "score": 1.0
+    },
+    {
+      "id": 311470,
+      "name": "Old Fashioned Egg Salad Sandwich",
+      "ingredients": [
+        "egg",
+        "onion"
+      ],
+      "original_ingredients": [
+        "egg",
+        "onion"
+      ],
+      "quantities": null,
+      "steps": [
+        "boil the egg till hard,shell and crumble with a fork,in a bowl.",
+        "add salad dressing and onion.",
+        "mix well.",
+        "spread on white bread."
+      ],
+      "minutes": 7,
+      "category": "Lunch/Snacks",
+      "keywords": [
+        "< 15 Mins",
+        "Easy"
+      ],
+      "AggregatedRating": 5.0,
+      "ReviewCount": 1.0,
+      "Calories": 233.0,
+      "ProteinContent": 10.8,
+      "RecipeServings": 1.0,
+      "matched": [
+        "egg",
+        "onion"
+      ],
+      "missing": [],
+      "coverage": 1.0,
+      "score": 1.0
+    },
+    {
+      "id": 292031,
+      "name": "Tropical Skin Savour for the Sensitive Skin Type",
+      "ingredients": [
+        "olive oil"
+      ],
+      "original_ingredients": [
+        "olive oil"
+      ],
+      "quantities": null,
+      "steps": [
+        "Combine the first 4 ingredients in a 125 ml bottle.  Fill the rest of the bottle with olive oil.",
+        "To use:  In the shower, shake the formula so that it distributes evenly and pour into your hand.  Rub into skin and especially on dry areas.  (Wonderful for taking make up off)",
+        "Rinse off and moisturize as usual.",
+        "Note:",
+        "-I use an old 125 ml olive oil container with a secure top for traveling.  No leaking!  For my trip, I needed 2 of these to last me.",
+        "- Use extreme caution when exiting from shower or bath tub as your feet might slip.",
+        "-I am super sensitive to anything that contains Sodium Laurel Sulphite.  This sudsing agent is in anything that \"bubbles\" (soap, hair shampoo, bubble bath, toothpaste and some foods)  This product, in it's commercial form is used to de-grease airplanes.  In it's pure form, it will burn the skin.  So, when looking for products, check the ingredients and usually SLS is the second ingredient.  There are liquid soaps on the market that do not have this ingredient and they are better for sensitive skin.  Look in health foods stores or there are a lot of companies that sell this product on line",
+        "- Tea Tree Essential Oil has numerous (wonderful) properties for healing troubled skin.  I always carry this when I travel for any cuts or scrapes.  I would use caution where applying this eso.  This could burn very sensitive skin.  Dilute it with some olive oil before applying or do a patch test first.",
+        "-  The No-Seems are tiny bugs that are in the sand.  I get multiple bites on my feet and ankles that can take up to 6 weeks to heal. My feet and ankles can swell up to another shoe size.  For these nasty critters, I found a homeopathic pill that helps with the bug bites.  I take this pill 3 days before I travel.  It is called Ledum Palustre. (you can find them in health food stores)  Afer taking this pill, the bugs stay away and I have minimal bites.  I highly recommend these and they have become \"holiday\" savors for me!"
+      ],
+      "minutes": 10,
+      "category": "Bath/Beauty",
+      "keywords": [
+        "Homeopathy/Remedies",
+        "< 15 Mins",
+        "Easy"
+      ],
+      "AggregatedRating": null,
+      "ReviewCount": null,
+      "Calories": 0.0,
+      "ProteinContent": 0.0,
+      "RecipeServings": null,
+      "matched": [
+        "olive oil"
+      ],
+      "missing": [],
+      "coverage": 1.0,
+      "score": 1.0
+    }
+  ],
+  "V2 Improved Baseline": [
+    {
+      "id": 311470,
+      "name": "Old Fashioned Egg Salad Sandwich",
+      "ingredients": [
+        "egg",
+        "onion"
+      ],
+      "original_ingredients": [
+        "egg",
+        "onion"
+      ],
+      "quantities": null,
+      "steps": [
+        "boil the egg till hard,shell and crumble with a fork,in a bowl.",
+        "add salad dressing and onion.",
+        "mix well.",
+        "spread on white bread."
+      ],
+      "minutes": 7,
+      "category": "Lunch/Snacks",
+      "keywords": [
+        "< 15 Mins",
+        "Easy"
+      ],
+      "AggregatedRating": 5.0,
+      "ReviewCount": 1.0,
+      "Calories": 233.0,
+      "ProteinContent": 10.8,
+      "RecipeServings": 1.0,
+      "matched": [
+        "egg",
+        "onion"
+      ],
+      "missing": [],
+      "coverage": 1.0,
+      "utilization": 0.4,
+      "score": 0.82
+    },
+    {
+      "id": 286255,
+      "name": "Jacks Tomato Soup",
+      "ingredients": [
+        "salt",
+        "tomato"
+      ],
+      "original_ingredients": [
+        "tomatoes",
+        "salt"
+      ],
+      "quantities": [
+        "1",
+        "1"
+      ],
+      "steps": [
+        "Boil Them."
+      ],
+      "minutes": 20,
+      "category": "Vegetable",
+      "keywords": [
+        "Low Protein",
+        "Low Cholesterol",
+        "Healthy",
+        "Kosher",
+        "< 30 Mins",
+        "Beginner Cook",
+        "Easy"
+      ],
+      "AggregatedRating": null,
+      "ReviewCount": null,
+      "Calories": 19.3,
+      "ProteinContent": 0.9,
+      "RecipeServings": 4.0,
+      "matched": [
+        "salt",
+        "tomato"
+      ],
+      "missing": [],
+      "coverage": 1.0,
+      "utilization": 0.4,
+      "score": 0.82
+    },
+    {
+      "id": 38676,
+      "name": "A Different Kind of French Toast",
+      "ingredients": [
+        "egg",
+        "hot mustard",
+        "onion",
+        "salt",
+        "tomato"
+      ],
+      "original_ingredients": [
+        "egg",
+        "salt",
+        "tomatoes",
+        "onion",
+        "hot mustard"
+      ],
+      "quantities": null,
+      "steps": [
+        "Break the egg into a cup or small bowl and beat with a fork till the yolk and egg white is mixed.",
+        "Put the salt in the egg mixture and stir.",
+        "Cut tomato into slices.",
+        "Cut up onion finely.",
+        "Heat pan with oil in it on medium till oil starts to cook.  Make sure the oil covers the entire pan.",
+        "Pour egg mixture in pan and put the piece of bread on top immediately or it will not stick.",
+        "Let it cook till the egg is golden brown on the one side and then flip it over.",
+        "When the other side is crunchy as well, take it out.",
+        "Spread the mustard on the side of the bread with the egg on it.",
+        "Add the remaining toppings and enjoy!"
+      ],
+      "minutes": 10,
+      "category": "Breakfast",
+      "keywords": [
+        "Czech",
+        "European",
+        "< 15 Mins",
+        "Beginner Cook",
+        "Easy"
+      ],
+      "AggregatedRating": 5.0,
+      "ReviewCount": 2.0,
+      "Calories": 317.6,
+      "ProteinContent": 10.7,
+      "RecipeServings": 1.0,
+      "matched": [
+        "egg",
+        "onion",
+        "salt",
+        "tomato"
+      ],
+      "missing": [
+        "hot mustard"
+      ],
+      "coverage": 0.8,
+      "utilization": 0.8,
+      "score": 0.7499999999999999
+    },
+    {
+      "id": 139213,
+      "name": "Huevos a La Mexicana",
+      "ingredients": [
+        "butter",
+        "egg",
+        "onion",
+        "salt",
+        "tomato"
+      ],
+      "original_ingredients": [
+        "eggs",
+        "tomatoes",
+        "onion",
+        "butter",
+        "salt"
+      ],
+      "quantities": null,
+      "steps": [
+        "Melt the butter with the oil in a deep skillet, add the onion and the peppers and sauté until the onion is translucent.",
+        "Add the tomato and the eggs, stirring constantly to prevent sticking until the eggs are done.",
+        "Season to taste with salt."
+      ],
+      "minutes": 15,
+      "category": "Breakfast",
+      "keywords": [
+        "Vegetable",
+        "Mexican",
+        "Very Low Carbs",
+        "< 15 Mins",
+        "Beginner Cook",
+        "Easy"
+      ],
+      "AggregatedRating": 5.0,
+      "ReviewCount": 35.0,
+      "Calories": 271.6,
+      "ProteinContent": 13.4,
+      "RecipeServings": 2.0,
+      "matched": [
+        "egg",
+        "onion",
+        "salt",
+        "tomato"
+      ],
+      "missing": [
+        "butter"
+      ],
+      "coverage": 0.8,
+      "utilization": 0.8,
+      "score": 0.7499999999999999
+    },
+    {
+      "id": 481472,
+      "name": "Bruschetta Al Pomodro E Basilico",
+      "ingredients": [
+        "basil leaves",
+        "olive oil",
+        "onion",
+        "salt",
+        "tomato"
+      ],
+      "original_ingredients": [
+        "olive oil",
+        "salt",
+        "tomatoes",
+        "onion",
+        "basil leaves"
+      ],
+      "quantities": null,
+      "steps": [
+        "Dip the bread slices into a mixture of ¼ cup Olive Oil, few teaspoons of Italian seasoning and salt.  Do not soak – just lightly place; you can event just brush for flavor.",
+        "Dice the tomatoes and onions, and place in mixing bowl.  Add the remainder Olive Oil, using extra if necessary, and add some salt and pepper and seasoning.  The perfect proportions of salt and Italian seasoning make the perfect dish.",
+        "Place the vegetables on the bread slices.  Toast for 5 minutes.",
+        "Season the toasted bruschettas with basil and Italian seasoning.  You may choose to add cheese.  Serve with wine and pasta."
+      ],
+      "minutes": 20,
+      "category": "Greens",
+      "keywords": [
+        "Onions",
+        "Vegetable",
+        "European",
+        "Low Protein",
+        "Kid Friendly",
+        "< 30 Mins",
+        "Easy"
+      ],
+      "AggregatedRating": null,
+      "ReviewCount": null,
+      "Calories": 271.1,
+      "ProteinContent": 2.6,
+      "RecipeServings": 5.0,
+      "matched": [
+        "olive oil",
+        "onion",
+        "salt",
+        "tomato"
+      ],
+      "missing": [
+        "basil leaves"
+      ],
+      "coverage": 0.8,
+      "utilization": 0.8,
+      "score": 0.7499999999999999
+    }
+  ]
+}

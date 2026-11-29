@@ -1,0 +1,12 @@
+{
+  "raw": 522517,
+  "valid": 516777,
+  "invalid": 2879,
+  "duplicate": 2861,
+  "train": 24000,
+  "validation": 3000,
+  "test": 3000,
+  "sample": 30000,
+  "unique_ingredients": 4080,
+  "missing_ratings": 14440
+}
