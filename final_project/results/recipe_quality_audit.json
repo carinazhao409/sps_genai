@@ -1,0 +1,17 @@
+{
+  "train": {
+    "count_mismatch": 18312,
+    "count_consistent": 3903,
+    "missing_quantity": 1339
+  },
+  "validation": {
+    "count_consistent": 458,
+    "count_mismatch": 2317,
+    "missing_quantity": 172
+  },
+  "test": {
+    "missing_quantity": 165,
+    "count_mismatch": 2292,
+    "count_consistent": 489
+  }
+}
