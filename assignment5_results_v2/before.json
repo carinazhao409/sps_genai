@@ -1,0 +1,132 @@
+{
+  "mean_reward": 1.3602619252598827,
+  "compliance": 0.0,
+  "examples": [
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "greedy",
+      "response": "A spreadsheet is a collection of information about a project or project's content, such as project goals, milestones, and milestones. It can be used to organize and organize information about projects, projects, and projects that are currently in progress.",
+      "reward": 1.7,
+      "compliant": false
+    },
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "sample",
+      "response": "A spreadsheet is a computer program that rotates between commonly used text and other text. This sort of program keeps track of the current text, as well as its elements. Therefore, they are a method for comparing and comparing text units.",
+      "reward": 1.7560975609756098,
+      "compliant": false
+    },
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "sample",
+      "response": "In traditional spreadsheet design programs, you don't have to care about various ship goals or durability metrics all at the same time. Instead, skills should be acquired over time to analyze, understand and share information with colleagues and customers.",
+      "reward": 1.925,
+      "compliant": false
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "greedy",
+      "response": "A photoynthesis process involves photosynthesis of oxygen and carbon dioxide. It involves photosynthesis of hydrogen and oxygen, which are produced by photosynthesis of oxygen and carbon dioxide.\n\nThe photosynthetic process involves photosynthesis of photosynt",
+      "reward": 1.5588235294117647,
+      "compliant": false
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "sample",
+      "response": "The term increase in photosynthesis refers specifically to the ability of material structures, energy sources, and water\u2014substances, like oxygen\u2014to increase their efficiency by intermittently replenishing the oxygen they provide to the atmosphere.",
+      "reward": 2.7941176470588234,
+      "compliant": false
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "sample",
+      "response": "Photochemicals such as cement, bleach, and kerosene are essential plant compounds to keep the environment green. In nearly all of the plants we examine, photosynthesis is the process of respiration, or photothermogenesis.",
+      "reward": 2.90625,
+      "compliant": false
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "greedy",
+      "response": "A median is a measure of the number of people in a given population. It's a measure of how many people are in a given area. It's a measure of how many people live in a given area.\n\nThe median",
+      "reward": 0.42857142857142855,
+      "compliant": false
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "sample",
+      "response": "The median represents the average income for a filing-level student residence in the state.\n\nOB: Hi, I'm Emma, a High School students' representative from Canada. I'd like to take a quick selfie. I'd",
+      "reward": 0.8108108108108109,
+      "compliant": false
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "sample",
+      "response": "Bass: Here's this chart, updated slightly since someone else posted it. Average Median Median Household Revenues: Median Household Spending Percentages. This excerpt from a recent report out of the Massachusetts Budget Council shows that compared to the",
+      "reward": 0.868421052631579,
+      "compliant": false
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "greedy",
+      "response": "Cloud computing is a new form of computing that combines the power of computers and data centers with the power of data centers. It's a way to store and manage large amounts of data and manage it efficiently.\n\nCloud computing is a",
+      "reward": 0.5813953488372093,
+      "compliant": false
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "sample",
+      "response": "Cloud computing brings huge amounts of new data in a single place. This means that there are tens of millions of connected devices and variables in the world to manage, analyze, and manage that data. Cloud computing can be used to serve large",
+      "reward": 0.7674418604651163,
+      "compliant": false
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "sample",
+      "response": "Cloud computing is a term that describes the ability for a connected computing system to perform tasks or services automatically, in a timely manner. This means different types of computations, middleware, and software that analyze and perform computations.",
+      "reward": 1.8157894736842106,
+      "compliant": false
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "greedy",
+      "response": "Water is important because it helps us breathe and maintain our health. It helps us maintain our health and prevent diseases. It helps us maintain our health and prevent diseases. It helps us maintain our health and prevent diseases.\n\nWater is",
+      "reward": 0.34146341463414637,
+      "compliant": false
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "sample",
+      "response": "Jeffrey Kluger: Why do you think water supplies are important? Sure, as they build food chains across the country, we can't let ourselves promote good water supplies by overlooking the negative effects of lead poisoning or stopped drinking it",
+      "reward": 0.925,
+      "compliant": false
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "sample",
+      "response": "Answer: Water will be important to you because you can build great houses, houses, and manufacturing infrastructure. Sure, you will be able to sell better water levels if you select bottled water. However, once your studio building supplies competitive use",
+      "reward": 3.269230769230769,
+      "compliant": false
+    },
+    {
+      "question": "What is regression?",
+      "mode": "greedy",
+      "response": "The regression method is a method that can be used to estimate the probability of a given outcome. It can be used to estimate the probability of a given outcome based on the number of outcomes that are likely to occur.\n\nThe regression",
+      "reward": 0.5348837209302325,
+      "compliant": false
+    },
+    {
+      "question": "What is regression?",
+      "mode": "sample",
+      "response": "This is a general approach to looking at the rDD method.\u00a0 It involves dividing variation in a monotonic series by an ordinal factor. The two major components of the complex are the order of degrees and the order of the basic",
+      "reward": 0.7804878048780488,
+      "compliant": false
+    },
+    {
+      "question": "What is regression?",
+      "mode": "sample",
+      "response": "The theory of regression relates to a mathematical term that describes a problem with interest . In the best research, we use regression to characterize proportions of changes in potential stocks. It considers the changes proportional to changes in the actual ownership situation. Scientific",
+      "reward": 0.7209302325581395,
+      "compliant": false
+    }
+  ]
+}

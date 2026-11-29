@@ -1,0 +1,132 @@
+{
+  "mean_reward": 0.9476073065178926,
+  "compliance": 0.0,
+  "examples": [
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "greedy",
+      "response": "A spreadsheet is a collection of information about a project or project's progress. It's a collection of information about the project or project's progress.\n\nA spreadsheet is a collection of information about a project or project's progress.",
+      "reward": 1.3170731707317074,
+      "compliant": false
+    },
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "sample",
+      "response": "A spreadsheet is a system of rules, values, and data structures designed by computing groups of numbers, then adding or subtracting them. Unfortunately, it doesn't follow a simple hierarchy scheme such that a row contains the number it represents, or",
+      "reward": 0.8536585365853658,
+      "compliant": false
+    },
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "sample",
+      "response": "A spreadsheet is essentially something that contains all of your data. It can store a sort of flow of all data or grouped by functions or lines or edits. Here's an example:\n\nSumming out your data takes heat. Here's",
+      "reward": 0.7317073170731707,
+      "compliant": false
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "greedy",
+      "response": "Photosynthesis is the process of converting sunlight into energy. It involves converting carbon dioxide into energy, which is then used to make electricity.\n\nThe process involves photosynthesis, which involves photosynthesis of oxygen and nitrogen.\n\nThe process",
+      "reward": 0.6111111111111112,
+      "compliant": false
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "sample",
+      "response": "Photoynthesis refers to the process of building and transporting materials that are produced when there is a flower. The growth of flowers, pollen, and other plant material all contributes to a significant amount of energy spent during the flowering year.\n\nHere",
+      "reward": 0.8292682926829268,
+      "compliant": false
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "sample",
+      "response": "Photosynthesis is the process by which photosynthesis converts chemicals to heat in the atmosphere, finally converting them into electricity. It works nearly as efficiently as electricity or traditional fuels for the same amount of time.\nWhen free radicals are extracted from sunlight",
+      "reward": 0.8809523809523809,
+      "compliant": false
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "greedy",
+      "response": "Median is the number of people in a household who are in the same household. It's the number of people who are in the same household at the same time.\n\nThe median is the number of people in the same household at the",
+      "reward": 0.36363636363636365,
+      "compliant": false
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "sample",
+      "response": "The median is a conservative estimate; 200 years ago maxima were expected based on realistic assumptions and according to their values, they should be similar. High certainty values are likely influenced by measurement errors, human errors, and large amount of variability.",
+      "reward": 1.9268292682926829,
+      "compliant": false
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "sample",
+      "response": "A median is a measure of median income, or how much someone makes across all income levels except labor. The median is the average income for all Americans. This excerpt from a recent report by the Urban Institute within the Census Bureau Show:",
+      "reward": 0.7441860465116279,
+      "compliant": false
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "greedy",
+      "response": "Cloud computing is a new form of computing that combines the power of computers and data centers with the power of data centers. Cloud computing is a new form of computing that combines the power of computers and data centers with the power of data centers.",
+      "reward": 1.3478260869565217,
+      "compliant": false
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "sample",
+      "response": "Cloud Computing (aka \"Cloud Computing\"), aka \"cloud-side distributed systems\", is a general term for providing distributed computing services to large organizations. This term refers to distributed computing resources that are shared by different organizations. Cloud and distributed computing resources",
+      "reward": 0.625,
+      "compliant": false
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "sample",
+      "response": "Cloud computing requires the power to run large and complex operations worldwide. Moreover, many large scale or semi-scale networks offer large volumes of data. For example, computations on middleware and Boltzmann analyze huge volumes of data at distances",
+      "reward": 0.8205128205128205,
+      "compliant": false
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "greedy",
+      "response": "Water is important because it helps us breathe and maintain our health. It helps us maintain our health and prevent diseases. It helps us maintain our health and prevent diseases.\n\nWater is important because it helps us breathe and maintain our health.",
+      "reward": 1.3333333333333333,
+      "compliant": false
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "sample",
+      "response": "While water can play an important role in society, it is not important enough to supply these assets. In fact, it's not necessary to supply water to meet all needs.\n\nIn many developed countries, if water is stopped, people",
+      "reward": 0.725,
+      "compliant": false
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "sample",
+      "response": "A Redwater Primitive Feeding System can provide you with the connection needed to raise a variety of crops, such as soy, aplum, almonds. The Nile River has resistance to drought and the necessary water needs. Due to use",
+      "reward": 0.868421052631579,
+      "compliant": false
+    },
+    {
+      "question": "What is regression?",
+      "mode": "greedy",
+      "response": "It's a measure of how often a change in the value of a variable is correlated with a change in the value of the underlying variable.\n\nThe regression coefficient is the percentage of the change in the value of the underlying variable that is",
+      "reward": 0.4444444444444444,
+      "compliant": false
+    },
+    {
+      "question": "What is regression?",
+      "mode": "sample",
+      "response": "Blawal regression, in general, refers to the way we class variables through jointness or correlation, from potentially positive values to negative values. To break down any equation, multiply complex numbers and decrease variables. Similar to regression, we can",
+      "reward": 0.8157894736842105,
+      "compliant": false
+    },
+    {
+      "question": "What is regression?",
+      "mode": "sample",
+      "response": "Unit values are fixed representations of the initial state of a system. For example, a specific flowchart would contain 2, 2.6, 3, 5, 6, 7, 8, 9, 10. However, once a flowchart",
+      "reward": 1.8181818181818183,
+      "compliant": false
+    }
+  ]
+}

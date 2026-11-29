@@ -1,0 +1,132 @@
+{
+  "mean_reward": 10.082196086936799,
+  "compliance": 0.8888888888888888,
+  "examples": [
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "greedy",
+      "response": "Answer: A spreadsheet processes and organizes information and produces reports.",
+      "reward": 10.88888888888889,
+      "compliant": true
+    },
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "sample",
+      "response": "Answer: A spreadsheet displays a balance sheet of all available data for a given amount over time.",
+      "reward": 10.875,
+      "compliant": true
+    },
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "sample",
+      "response": "Answer: A spreadsheet uses a series of tables to communicate with each column.",
+      "reward": 10.916666666666668,
+      "compliant": true
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "greedy",
+      "response": "Answer: Photosynthesis uses sunlight as an energy source to produce food through photosynthesis.",
+      "reward": 10.916666666666668,
+      "compliant": true
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "sample",
+      "response": "Answer: Photosynthesis is the production of sunlight through photosynthetic photosystems.",
+      "reward": 11.0,
+      "compliant": true
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "sample",
+      "response": "Answer: Photosynthesis involves photosynthesis that helps produce food through photosynthesis that releases sunlight and other elements through photosynthesis that helps achieve food quality through photosynthesis.",
+      "reward": 10.583333333333332,
+      "compliant": true
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "greedy",
+      "response": "Answer: A median is a value that can change during a calculation or experiment.",
+      "reward": 10.846153846153847,
+      "compliant": true
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "sample",
+      "response": "Answer: Median is an estimate of how likely a given population is to engage in activities and interests.",
+      "reward": 10.941176470588236,
+      "compliant": true
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "sample",
+      "response": "Answer: A median is a value that shows how likely an event is to cause an event.",
+      "reward": 10.75,
+      "compliant": true
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "greedy",
+      "response": "Answer: Cloud computing uses distributed and distributed computing units to manage and manage data and perform tasks.",
+      "reward": 10.6875,
+      "compliant": true
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "sample",
+      "response": "Answer: Cloud computing allows computers and other data centers to produce and manage data and manage large amounts of data efficiently.",
+      "reward": 10.75,
+      "compliant": true
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "sample",
+      "response": "Answer: Cloud computing uses layers of computing, called clouds, to maximize performance and reduce downtime.",
+      "reward": 10.928571428571429,
+      "compliant": true
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "greedy",
+      "response": "Answer: Water plays an important role in life and helps maintain health and well-being.",
+      "reward": 10.928571428571429,
+      "compliant": true
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "sample",
+      "response": "Answer:",
+      "reward": 4.0,
+      "compliant": false
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "sample",
+      "response": "Answer: Although availability is a critical issue, understanding water uses is important to reduce food waste and energy use.",
+      "reward": 10.944444444444445,
+      "compliant": true
+    },
+    {
+      "question": "What is regression?",
+      "mode": "greedy",
+      "response": "Answer: A regression is a testable relationship that can be used to test a relationship.",
+      "reward": 10.785714285714285,
+      "compliant": true
+    },
+    {
+      "question": "What is regression?",
+      "mode": "sample",
+      "response": "Answer:",
+      "reward": 4.0,
+      "compliant": false
+    },
+    {
+      "question": "What is regression?",
+      "mode": "sample",
+      "response": "Answer: In regression, the regression of an event according to the distribution of time is used to solve an action.",
+      "reward": 10.736842105263158,
+      "compliant": true
+    }
+  ]
+}

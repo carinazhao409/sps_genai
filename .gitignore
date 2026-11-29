@@ -1,19 +1,36 @@
+# Python environment
 .venv/
 __pycache__/
 *.pyc
-data/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration and IDE
 .env
 .vscode/
 .vs/
-gan_samples/
-*.py[cod]
 
 # Jupyter
 .ipynb_checkpoints/
 
 # Downloaded datasets
+data/
 data/MNIST/
+
+# Generated samples
+gan_samples/
 
 # Model checkpoints
 *.pt
 *.pth
+
+# Assignment 5 intermediate checkpoints
+app/gpt2_rl_model/
+app/gpt2_rl_model_v1/
+app/gpt2_rl_model_v2/
+app/gpt2_rl_model_v3/
+app/gpt2_warmup_model/
+
+# Smoke testing
+assignment5_smoke_model/
+assignment5_smoke_results/

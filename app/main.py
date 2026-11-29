@@ -237,3 +237,14 @@ def generate_energy():
     model, _ = load_image_generator('energy')
     image = langevin_sample(model, device=DEVICE)
     return png_response(image)
+
+
+@app.post('/generate_with_rl')
+def generate_with_rl(request: TextGenerationRequest):
+    if not request.start_word.strip() or not 1 <= request.length <= 256:
+        raise HTTPException(status_code=422, detail='Provide a question and length between 1 and 256')
+    from app.gpt2_rl import generate_rl_answer
+    try:
+        return generate_rl_answer(request.start_word, request.length)
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc

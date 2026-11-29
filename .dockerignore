@@ -1,7 +1,28 @@
+# Python environment
 .venv/
-.git/
 __pycache__/
 *.pyc
+.pytest_cache/
+
+# Git and IDE
+.git/
+.vscode/
+.vs/
+
+# Local configuration and datasets
 .env
 data/
 .ipynb_checkpoints/
+
+# Assignment 5 intermediate checkpoints
+assignment5_smoke_model/
+app/gpt2_rl_model/
+app/gpt2_rl_model_v1/
+app/gpt2_rl_model_v2/
+app/gpt2_rl_model_v3/
+app/gpt2_warmup_model/
+
+# Experimental results
+assignment5_smoke_results/
+assignment5_results*/
+assignment5_warmup_results/

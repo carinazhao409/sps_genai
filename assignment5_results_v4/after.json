@@ -1,0 +1,132 @@
+{
+  "mean_reward": 10.532350479280304,
+  "compliance": 0.9444444444444444,
+  "examples": [
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "greedy",
+      "response": "Answer: A spreadsheet processes and organizes information and produces reports.",
+      "reward": 10.88888888888889,
+      "compliant": true
+    },
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "sample",
+      "response": "Answer: A spreadsheet displays a summary of results for each data type.",
+      "reward": 10.90909090909091,
+      "compliant": true
+    },
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "sample",
+      "response": "Answer: A spreadsheet processes and organizes information and generates graphs and charts.",
+      "reward": 10.818181818181818,
+      "compliant": true
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "greedy",
+      "response": "Answer: Photosynthesis uses sunlight as an energy source to produce food through photosynthesis.",
+      "reward": 10.916666666666668,
+      "compliant": true
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "sample",
+      "response": "Answer: Photosynthesis involves photosynthetic reactions that convert sunlight back into food through photosynthesis.",
+      "reward": 10.916666666666668,
+      "compliant": true
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "sample",
+      "response": "Answer: Photosynthesis arises when photosynthesis produces food through photosynthesis.",
+      "reward": 10.75,
+      "compliant": true
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "greedy",
+      "response": "Answer: A median is a value that can change during a calculation or experiment.",
+      "reward": 10.846153846153847,
+      "compliant": true
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "sample",
+      "response": "Answer: A median is a ratio of the median value that can change over time.",
+      "reward": 10.857142857142858,
+      "compliant": true
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "sample",
+      "response": "Answer: A median is a distribution of distribution points that can improve a particular increase or decrease in a population.",
+      "reward": 10.789473684210527,
+      "compliant": true
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "greedy",
+      "response": "Answer: Cloud computing uses distributed computing clusters to manage and manage data and manage data across multiple computing clusters.",
+      "reward": 10.61111111111111,
+      "compliant": true
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "sample",
+      "response": "Answer: Cloud computing applications use cloud computing services to manage information and perform tasks for customers.",
+      "reward": 10.866666666666667,
+      "compliant": true
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "sample",
+      "response": "Answer: Cloud computing is a high-performance computing system that can process and manage data and perform tasks efficiently.",
+      "reward": 10.88888888888889,
+      "compliant": true
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "greedy",
+      "response": "Answer: Water plays an important role in life and helps maintain health and well-being.",
+      "reward": 10.928571428571429,
+      "compliant": true
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "sample",
+      "response": "Answer: Water can change the tone and impact pronunciation and sounds.",
+      "reward": 10.9,
+      "compliant": true
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "sample",
+      "response": "Answer: Water plays an important role in life and ecosystems.",
+      "reward": 11.0,
+      "compliant": true
+    },
+    {
+      "question": "What is regression?",
+      "mode": "greedy",
+      "response": "Answer: A regression is a testable relationship that can be used to test a relationship.",
+      "reward": 10.785714285714285,
+      "compliant": true
+    },
+    {
+      "question": "What is regression?",
+      "mode": "sample",
+      "response": "Answer:\nAnswer:",
+      "reward": 5.0,
+      "compliant": false
+    },
+    {
+      "question": "What is regression?",
+      "mode": "sample",
+      "response": "Answer: A regression represents a change in how an item is purchased.",
+      "reward": 10.90909090909091,
+      "compliant": true
+    }
+  ]
+}

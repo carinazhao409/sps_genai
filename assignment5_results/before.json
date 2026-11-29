@@ -1,0 +1,132 @@
+{
+  "mean_reward": 0.705633783432044,
+  "compliance": 0.0,
+  "examples": [
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "greedy",
+      "response": "A spreadsheet is a collection of information about a project or project's progress. It can be used to organize and organize data, or it can be used to organize and organize data about a specific project or project.\n\nA spreadsheet is a",
+      "reward": 0.46511627906976744,
+      "compliant": false
+    },
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "sample",
+      "response": "A spreadsheet is a system of rules, values, and data structures designed by computing groups of numbers, then adding or subtracting them. Unfortunately, it doesn't follow a simple hierarchy scheme such that a row contains the number it represents, or",
+      "reward": 0.8536585365853658,
+      "compliant": false
+    },
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "sample",
+      "response": "A spreadsheet is a set of data describing things that are commonly seen in various fields.\nLet's take an example of a two-dimensional problem:\n1. A Blu-ray player plan presents a picture of an ocean.\n2",
+      "reward": 0.8205128205128205,
+      "compliant": false
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "greedy",
+      "response": "Photosynthesis is the process of converting sunlight into energy. It involves converting carbon dioxide into oxygen and other gases.\n\nThe process involves converting sunlight into energy.\n\nThe process involves converting sunlight into oxygen and other gases.\n\nThe",
+      "reward": 0.4594594594594595,
+      "compliant": false
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "sample",
+      "response": "Photoynthesis is the process of collecting materials and their effects on the environment.\nWell, flowerbuds are photosynthetic plants that spend most of their time on flowers. They pollinate the leaves and plants on which they grow. Once",
+      "reward": 0.7567567567567568,
+      "compliant": false
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "sample",
+      "response": "Photosynthesis is the process by which photosynthesis converts chemicals to heat in the atmosphere, finally converting them into electricity. It works nearly as efficiently as electricity or carbon dioxide for the same amount of time.\nWhen free radicals are released from sunlight",
+      "reward": 0.8809523809523809,
+      "compliant": false
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "greedy",
+      "response": "A median is a measure of the number of people in a given population. It is the number of people in a given city or town. It is the number of people in a given county or city.\n\nThe median is a measure",
+      "reward": 0.37209302325581395,
+      "compliant": false
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "sample",
+      "response": "The median is a conservative estimate; 200,000 families with incomes over $50,000 qualify according to the Tax Foundation. That means, a family earning $50,000 or less will be considered \"affordable\" if they don't",
+      "reward": 0.8648648648648649,
+      "compliant": false
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "sample",
+      "response": "A median is a measure of median income, or how much someone makes across all income levels except labor. The median is the average income for all Americans. This is a measure of how well the average family within the United States is doing in",
+      "reward": 0.6222222222222222,
+      "compliant": false
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "greedy",
+      "response": "Cloud computing is a new concept that involves computing systems that are distributed across multiple computers. This means that each computer can be used for a specific purpose, such as storing information or performing other tasks.\n\nCloud computing is a new concept that",
+      "reward": 0.7441860465116279,
+      "compliant": false
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "sample",
+      "response": "Cloud Computing (aka \"Cloud Computing\"), aka \"RaaS\", refers to RaaS or decentralization as opposed to the traditional financial system with centralized control over your financial and legal affairs. This will not only be improving your financial performance",
+      "reward": 0.7837837837837838,
+      "compliant": false
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "sample",
+      "response": "Cloud computing requires the power to run large and complex operations worldwide. Moreover, many large scale or semi-scale networks offer large volumes of data. For example, computations on middleware and Boltzmann analyze huge volumes of data at distances",
+      "reward": 0.8205128205128205,
+      "compliant": false
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "greedy",
+      "response": "Water is important because it helps us breathe and maintain our health. It helps us maintain our health and prevent diseases. It helps us maintain our health and prevent diseases. It helps us maintain our health and prevent diseases.\n\nWater is important",
+      "reward": 0.3333333333333333,
+      "compliant": false
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "sample",
+      "response": "While water can play an important role in society, it is not important enough to supply the proper supply of food, sanitation, or adequate housing across a large common area. Timely, reliable, stable, and reliable water supplies are essential to",
+      "reward": 0.875,
+      "compliant": false
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "sample",
+      "response": "A Redwater Primer discusses priorities for reducing runoff in rivers, streams and lakes.\nWisconsin's infrastructure is designed to draw, transport, store and manage greenhouse levels that can help strengthen our economy and safety. By recycling and applying competitive use",
+      "reward": 0.925,
+      "compliant": false
+    },
+    {
+      "question": "What is regression?",
+      "mode": "greedy",
+      "response": "It's a measure of how well a given set of variables is performing in a given situation. It's a measure of how well a given set of variables is performing in a given situation.\n\nLet's say you have a set of",
+      "reward": 0.4090909090909091,
+      "compliant": false
+    },
+    {
+      "question": "What is regression?",
+      "mode": "sample",
+      "response": "Blawal et al. (2004) investigated the effect of classifying different realities in psychology, psychology and sociology. They found that classifying each experience within any given study unit complex statistical and empirical variables. Similarness is crucial in psychology",
+      "reward": 0.8648648648648649,
+      "compliant": false
+    },
+    {
+      "question": "What is regression?",
+      "mode": "sample",
+      "response": "Unit values are fixed representations of the initial state of a given manifold. Such variables are are defined using v(N) , whose quantitative proportions are proportional to their x-values in the series multiplied by negative numbers (d} ). For example",
+      "reward": 0.85,
+      "compliant": false
+    }
+  ]
+}

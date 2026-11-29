@@ -33,15 +33,15 @@ WORKDIR /code
 # 5. Copy dependency configuration
 # --------------------------------------------------
 
-COPY pyproject.toml README.md /code/
+COPY pyproject.toml uv.lock README.md /code/
 
 COPY ./src /code/src
 
 # --------------------------------------------------
-# 6. Install project dependencies
+# 6. Install locked project dependencies
 # --------------------------------------------------
 
-RUN uv sync --no-dev --python 3.13
+RUN uv sync --locked --no-dev --python 3.13
 
 # --------------------------------------------------
 # 7. Download spaCy English language model
@@ -50,12 +50,14 @@ RUN uv sync --no-dev --python 3.13
 RUN uv run --no-sync python -m spacy download en_core_web_lg
 
 # --------------------------------------------------
-# 8. Copy application code and trained CNN
+# 8. Copy application and trained models
 # --------------------------------------------------
 
 COPY ./app /code/app
 
-# Keep the trained LSTM checkpoint inside the app directory.
+# Verify the final Assignment 5 checkpoint exists.
+RUN test -f /code/app/gpt2_rl_model_v4/config.json && \
+    test -f /code/app/gpt2_rl_model_v4/model.safetensors
 
 # --------------------------------------------------
 # 9. Expose FastAPI port

@@ -1,0 +1,132 @@
+{
+  "mean_reward": -0.03331905299083476,
+  "compliance": 0.0,
+  "examples": [
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "greedy",
+      "response": "A spreadsheet is a collection of information about a project or project's progress. It can be used to organize and organize",
+      "reward": -0.18181818181818177,
+      "compliant": false
+    },
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "sample",
+      "response": "A spreadsheet is a computer program that rotates between commonly used text and other text. This sort of program keeps track",
+      "reward": -0.1428571428571429,
+      "compliant": false
+    },
+    {
+      "question": "What is a spreadsheet?",
+      "mode": "sample",
+      "response": "A spreadsheet is a large, fixed, online system where information is frequently found on the Internet and it can change dramatically",
+      "reward": -0.09523809523809523,
+      "compliant": false
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "greedy",
+      "response": "Photynthesis is the process of converting sunlight into energy. It involves photosynthesis, which involves photosynthesis of carbon dioxide",
+      "reward": -0.16666666666666663,
+      "compliant": false
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "sample",
+      "response": "Chemical reactions that spin up stranded molecules that are provided to serve various ship products are responsible for all natural and human",
+      "reward": -0.09090909090909094,
+      "compliant": false
+    },
+    {
+      "question": "What is photosynthesis?",
+      "mode": "sample",
+      "response": "Hydrology refers to the process by which oxygen does its energy purchase from other sources. It takes heat from above and",
+      "reward": -0.04761904761904767,
+      "compliant": false
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "greedy",
+      "response": "A median is a measure of the number of people in a given population. It's a measure of how many people",
+      "reward": -0.31818181818181823,
+      "compliant": false
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "sample",
+      "response": "The median increase in Medicaid spending since 2013 was between 2.7% and 4% (betuses 0.",
+      "reward": 1.0,
+      "compliant": false
+    },
+    {
+      "question": "Explain a median.",
+      "mode": "sample",
+      "response": "NTSB guidance on the median provides an accurate understanding of income in determining which factors can influence how much income a",
+      "reward": -0.04761904761904767,
+      "compliant": false
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "greedy",
+      "response": "Cloud computing is a new form of computing that combines the power of computers and data centers with the power of data centers",
+      "reward": -0.30434782608695654,
+      "compliant": false
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "sample",
+      "response": "Cloud computing can help tackle real-time challenges such as high availability and low latency, but it also offers one challenge",
+      "reward": 0.0,
+      "compliant": false
+    },
+    {
+      "question": "What is cloud computing?",
+      "mode": "sample",
+      "response": "We're overjoyed to announce Cloud Computing availability!\n\nThe cloud computing revolution continues to revolutionize how we",
+      "reward": -0.23529411764705888,
+      "compliant": false
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "greedy",
+      "response": "Water is important because it helps us breathe and maintain our health. It helps us maintain our health and prevent diseases.",
+      "reward": 0.6666666666666666,
+      "compliant": false
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "sample",
+      "response": "The Turkish government is using a powdered version of water for drinking water. It uses it in many villages to create natural",
+      "reward": -0.09090909090909094,
+      "compliant": false
+    },
+    {
+      "question": "Why is water important?",
+      "mode": "sample",
+      "response": "Brief Notes: High volume rain are likely to be responsible for flooding in many areas, as well as impacting entire",
+      "reward": -0.050000000000000044,
+      "compliant": false
+    },
+    {
+      "question": "What is regression?",
+      "mode": "greedy",
+      "response": "The regression method is a method that can be used to estimate the probability of a given outcome. It can be used",
+      "reward": -0.2727272727272727,
+      "compliant": false
+    },
+    {
+      "question": "What is regression?",
+      "mode": "sample",
+      "response": "So what is regression? What causes regressions? Let me explain.\nIt is when such regression is observed, but",
+      "reward": -0.2222222222222222,
+      "compliant": false
+    },
+    {
+      "question": "What is regression?",
+      "mode": "sample",
+      "response": "After discussing regression, it's worth considering a few different approaches to analysis of method within the leaner distribution. Because",
+      "reward": 0.0,
+      "compliant": false
+    }
+  ]
+}
