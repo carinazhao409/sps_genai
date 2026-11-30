@@ -1,6 +1,5 @@
-﻿import sys
+import sys
 import json
-import types
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -8,31 +7,14 @@ sys.path.insert(0, str(ROOT))
 
 from fridge_app.recognize import IngredientRecognizer
 
-# Load CNN V1 using the original recognition module.
-v1 = IngredientRecognizer()
-
-# Load CNN V2 using the same inference implementation.
-source = ROOT / "fridge_app/recognize.py"
-code = source.read_text(encoding="utf-8-sig")
-
-if "ingredient_cnn.pth" not in code:
-    raise RuntimeError(
-        "Checkpoint filename not found in recognize.py"
-    )
-
-code = code.replace(
-    "ingredient_cnn.pth",
-    "ingredient_cnn_v2.pth"
+# Explicit checkpoints for reproducible evaluation.
+v1 = IngredientRecognizer(
+    checkpoint=ROOT / "models/ingredient_cnn.pth"
 )
 
-module = types.ModuleType("fridge_app.recognize_v2")
-module.__file__ = str(source)
-module.__package__ = "fridge_app"
-sys.modules[module.__name__] = module
-
-exec(compile(code, str(source), "exec"), module.__dict__)
-
-v2 = module.IngredientRecognizer()
+v2 = IngredientRecognizer(
+    checkpoint=ROOT / "models/ingredient_cnn_v2.pth"
+)
 
 records = []
 summaries = {}

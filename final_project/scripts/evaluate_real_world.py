@@ -1,4 +1,4 @@
-﻿import sys
+import sys
 import json
 from pathlib import Path
 
@@ -7,7 +7,9 @@ sys.path.insert(0, str(ROOT))
 
 from fridge_app.recognize import IngredientRecognizer
 
-recognizer = IngredientRecognizer()
+recognizer = IngredientRecognizer(
+    checkpoint=ROOT / "models/ingredient_cnn.pth"
+)
 
 directory = ROOT / "data/real_world"
 
