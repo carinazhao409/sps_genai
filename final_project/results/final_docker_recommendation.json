@@ -1,0 +1,307 @@
+﻿{
+    "recipes":  [
+                    {
+                        "id":  286255,
+                        "name":  "Jacks Tomato Soup",
+                        "ingredients":  [
+                                            "salt",
+                                            "tomato"
+                                        ],
+                        "original_ingredients":  [
+                                                     "tomatoes",
+                                                     "salt"
+                                                 ],
+                        "quantities":  [
+                                           "1",
+                                           "1"
+                                       ],
+                        "steps":  [
+                                      "Boil Them."
+                                  ],
+                        "minutes":  20,
+                        "category":  "Vegetable",
+                        "keywords":  [
+                                         "Low Protein",
+                                         "Low Cholesterol",
+                                         "Healthy",
+                                         "Kosher",
+                                         "\u003c 30 Mins",
+                                         "Beginner Cook",
+                                         "Easy"
+                                     ],
+                        "AggregatedRating":  null,
+                        "ReviewCount":  null,
+                        "Calories":  19.3,
+                        "ProteinContent":  0.9,
+                        "RecipeServings":  4.0,
+                        "data_quality":  {
+                                             "status":  "count_consistent",
+                                             "ingredient_count":  2,
+                                             "quantity_count":  2
+                                         },
+                        "matched":  [
+                                        "salt",
+                                        "tomato"
+                                    ],
+                        "missing":  [
+
+                                    ],
+                        "coverage":  1.0,
+                        "utilization":  0.4,
+                        "score":  0.82,
+                        "quality_warning":  "Ingredient and quantity counts agree. Completeness is not independently verified."
+                    },
+                    {
+                        "id":  369980,
+                        "name":  "Spanish Omelet",
+                        "ingredients":  [
+                                            "egg",
+                                            "olive oil",
+                                            "potato",
+                                            "salt"
+                                        ],
+                        "original_ingredients":  [
+                                                     "eggs",
+                                                     "potato",
+                                                     "olive oil",
+                                                     "salt"
+                                                 ],
+                        "quantities":  [
+                                           "4",
+                                           "1",
+                                           "1/4",
+                                           "1/4"
+                                       ],
+                        "steps":  [
+                                      "Wash \u0026 cut potatoes into thin slices.",
+                                      "In a large skillet, heat 2 tablespoons of olive oil, then add potatoes \u0026 salt.",
+                                      "Fry, stirring occasionally, perhaps about 5 minutes, until potatoes are a golden color, then remove from the skillet \u0026 spread out on a paper-towel covered platter so that much of the oil can be removed.",
+                                      "In a large bowl, whisk eggs well, then to them add the potatoes, mixing well.",
+                                      "Using the same skillet as before, cover the bottom of the pan with a thin layer of oil, about 1-2 tablespoons.",
+                                      "Once the oil is hot, add potato \u0026 egg mixture, shaking the pan gently as you move the mixture, so that none sticks to the bottom.",
+                                      "Once omelet seems to be cooked, about 10 minutes, use a large plate to tip the omelet out of the skillet. After adding a little more oil to the skillet, slide the omelet in again, this time putting it in top-side down \u0026 cooking it until the under-side is also golden.",
+                                      "Serve hot or cold."
+                                  ],
+                        "minutes":  25,
+                        "category":  "Breakfast",
+                        "keywords":  [
+                                         "Potato",
+                                         "Vegetable",
+                                         "Spanish",
+                                         "European",
+                                         "\u003c 30 Mins",
+                                         "Easy"
+                                     ],
+                        "AggregatedRating":  5.0,
+                        "ReviewCount":  6.0,
+                        "Calories":  373.6,
+                        "ProteinContent":  11.4,
+                        "RecipeServings":  3.0,
+                        "data_quality":  {
+                                             "status":  "count_consistent",
+                                             "ingredient_count":  4,
+                                             "quantity_count":  4
+                                         },
+                        "matched":  [
+                                        "egg",
+                                        "olive oil",
+                                        "salt"
+                                    ],
+                        "missing":  [
+                                        "potato"
+                                    ],
+                        "coverage":  0.75,
+                        "utilization":  0.6,
+                        "score":  0.6549999999999998,
+                        "quality_warning":  "Ingredient and quantity counts agree. Completeness is not independently verified."
+                    },
+                    {
+                        "id":  313542,
+                        "name":  "Fried Egg With Ham",
+                        "ingredients":  [
+                                            "egg",
+                                            "ham",
+                                            "olive oil"
+                                        ],
+                        "original_ingredients":  [
+                                                     "egg",
+                                                     "ham",
+                                                     "olive oil"
+                                                 ],
+                        "quantities":  [
+                                           "1",
+                                           "30",
+                                           "1"
+                                       ],
+                        "steps":  [
+                                      "Place the oil in pan.",
+                                      "Fried the egg with ham."
+                                  ],
+                        "minutes":  6,
+                        "category":  "Very Low Carbs",
+                        "keywords":  [
+                                         "Brunch",
+                                         "\u003c 15 Mins",
+                                         "Easy"
+                                     ],
+                        "AggregatedRating":  5.0,
+                        "ReviewCount":  3.0,
+                        "Calories":  235.0,
+                        "ProteinContent":  13.0,
+                        "RecipeServings":  1.0,
+                        "data_quality":  {
+                                             "status":  "count_consistent",
+                                             "ingredient_count":  3,
+                                             "quantity_count":  3
+                                         },
+                        "matched":  [
+                                        "egg",
+                                        "olive oil"
+                                    ],
+                        "missing":  [
+                                        "ham"
+                                    ],
+                        "coverage":  0.6666666666666666,
+                        "utilization":  0.4,
+                        "score":  0.5366666666666666,
+                        "quality_warning":  "Ingredient and quantity counts agree. Completeness is not independently verified."
+                    },
+                    {
+                        "id":  462760,
+                        "name":  "Home Made Noodles",
+                        "ingredients":  [
+                                            "egg",
+                                            "flour",
+                                            "olive oil"
+                                        ],
+                        "original_ingredients":  [
+                                                     "flour",
+                                                     "eggs",
+                                                     "olive oil"
+                                                 ],
+                        "quantities":  [
+                                           "2",
+                                           "3",
+                                           "1"
+                                       ],
+                        "steps":  [
+                                      "make a circular well with the flour.",
+                                      "crack all three eggs in the well and add oil.",
+                                      "scoop some of the flour from the walls on top of eggs and oil and gentaly mix flour into eggs and oil.",
+                                      "once the eggs have encorporated the flour mix with you hands  until all in united.",
+                                      "if you can\u0027t get all of the flour mixxed in, add a teaspoons of water then knead it one or two more minute.",
+                                      "knead mixed dough 30 seconds or so the make it into three even balls.",
+                                      "flaten and cut to desired shape. make sure the noodles arent more then an 8th of an inch thick.",
+                                      "cook until the arent raw and eat plain or use raw in lasagna or other bakes dish!",
+                                      "9:enjoy!"
+                                  ],
+                        "minutes":  30,
+                        "category":  "Spaghetti",
+                        "keywords":  [
+                                         "European",
+                                         "Toddler Friendly",
+                                         "Healthy",
+                                         "Kid Friendly",
+                                         "Free Of...",
+                                         "\u003c 30 Mins",
+                                         "Easy",
+                                         "From Scratch"
+                                     ],
+                        "AggregatedRating":  null,
+                        "ReviewCount":  null,
+                        "Calories":  291.1,
+                        "ProteinContent":  11.2,
+                        "RecipeServings":  null,
+                        "data_quality":  {
+                                             "status":  "count_consistent",
+                                             "ingredient_count":  3,
+                                             "quantity_count":  3
+                                         },
+                        "matched":  [
+                                        "egg",
+                                        "olive oil"
+                                    ],
+                        "missing":  [
+                                        "flour"
+                                    ],
+                        "coverage":  0.6666666666666666,
+                        "utilization":  0.4,
+                        "score":  0.5366666666666666,
+                        "quality_warning":  "Ingredient and quantity counts agree. Completeness is not independently verified."
+                    },
+                    {
+                        "id":  483987,
+                        "name":  "Macarraca Salad",
+                        "ingredients":  [
+                                            "garlic",
+                                            "olive oil",
+                                            "onion",
+                                            "pepper",
+                                            "salt",
+                                            "tomato",
+                                            "vinegar"
+                                        ],
+                        "original_ingredients":  [
+                                                     "tomatoes",
+                                                     "pepper",
+                                                     "onion",
+                                                     "garlic clove",
+                                                     "salt",
+                                                     "olive oil",
+                                                     "vinegar"
+                                                 ],
+                        "quantities":  [
+                                           "1",
+                                           "1",
+                                           "1/2",
+                                           "1",
+                                           "1",
+                                           "1",
+                                           "1"
+                                       ],
+                        "steps":  [
+                                      "Mix tomato, pepper, onion, garlic, salt, olive oil and vinegar together.",
+                                      "Chill."
+                                  ],
+                        "minutes":  10,
+                        "category":  "Vegetable",
+                        "keywords":  [
+                                         "Spanish",
+                                         "European",
+                                         "Low Protein",
+                                         "Vegan",
+                                         "Low Cholesterol",
+                                         "Healthy",
+                                         "\u003c 15 Mins",
+                                         "Easy"
+                                     ],
+                        "AggregatedRating":  null,
+                        "ReviewCount":  null,
+                        "Calories":  38.7,
+                        "ProteinContent":  1.1,
+                        "RecipeServings":  2.0,
+                        "data_quality":  {
+                                             "status":  "count_consistent",
+                                             "ingredient_count":  7,
+                                             "quantity_count":  7
+                                         },
+                        "matched":  [
+                                        "olive oil",
+                                        "onion",
+                                        "salt",
+                                        "tomato"
+                                    ],
+                        "missing":  [
+                                        "garlic",
+                                        "pepper",
+                                        "vinegar"
+                                    ],
+                        "coverage":  0.5714285714285714,
+                        "utilization":  0.8,
+                        "score":  0.4899999999999999,
+                        "quality_warning":  "Ingredient and quantity counts agree. Completeness is not independently verified."
+                    }
+                ],
+    "eligible_catalog":  3903,
+    "notice":  "Coverage uses recorded ingredients only. Diet and cuisine filters use source tags, not verified dietary or allergy safety."
+}
