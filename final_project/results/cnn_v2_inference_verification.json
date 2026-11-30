@@ -1,0 +1,8 @@
+{
+  "model": "CNN V2",
+  "test_images": 1674,
+  "correct_predictions": 1632,
+  "inference_accuracy": 0.974910394265233,
+  "original_test_accuracy": 0.974910394265233,
+  "accuracy_consistent": true
+}

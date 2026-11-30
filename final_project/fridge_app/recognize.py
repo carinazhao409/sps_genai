@@ -14,7 +14,7 @@ class IngredientRecognizer:
     def __init__(self, checkpoint=None):
 
         checkpoint = checkpoint or (
-            ROOT / "models/ingredient_cnn.pth"
+            ROOT / "models/ingredient_cnn_v2.pth"
         )
 
         saved = torch.load(
@@ -81,3 +81,4 @@ class IngredientRecognizer:
             ),
             "requires_confirmation": True
         }
+
