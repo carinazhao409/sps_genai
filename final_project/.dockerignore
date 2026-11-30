@@ -10,3 +10,5 @@ data/deployment/*
 models/*
 !models/recipe_vae.pth
 !models/ingredient_cnn.pth
+
+!models/ingredient_cnn_v2.pth
